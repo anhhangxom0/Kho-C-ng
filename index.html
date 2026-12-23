@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/png;base64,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">
+<title>Cộng Kho – Quản lý kho Cộng Cà Phê</title>
+<style>:root{--bg:#f6f3ec;--card:#fffdf8;--ink:#23261f;--mut:#6b6f63;--line:#e2ddd0;--acc:#3f5b3a;--acc2:#e9efe4;--ok:#2e7d4f;--okb:#e3f3e8;--warn:#a96a00;--warnb:#fff1d6;--bad:#b3261e;--badb:#fde7e5;--info:#1d5fa8;--infob:#e4eefa}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:22px 0 10px}h3{font-size:17px;margin:14px 0 8px}
+.sub{color:var(--mut);margin:0 0 16px;font-size:16px}
+#app{display:flex;min-height:100vh}
+nav.side{width:232px;background:var(--acc);color:#f3f6ef;padding:16px 10px;flex:none;position:sticky;top:0;height:100vh;overflow:auto}
+nav.side .brand{font-weight:700;font-size:18px;padding:4px 10px 14px;letter-spacing:.2px}
+nav.side .brand small{display:block;font-weight:400;opacity:.75;font-size:12px}
+nav.side a{display:flex;gap:10px;align-items:center;color:inherit;text-decoration:none;padding:9px 12px;border-radius:9px;margin:2px 0;cursor:pointer}
+nav.side a:hover{background:rgba(255,255,255,.12)}nav.side a.on{background:rgba(255,255,255,.2);font-weight:600}
+nav.side .who{margin-top:16px;padding:10px 12px;border-top:1px solid rgba(255,255,255,.2);font-size:13px}
+main{flex:1;min-width:0;padding:22px 26px 60px;max-width:1280px}
+.topbar{display:none}
+@media (max-width:820px){#app{display:block}nav.side{position:fixed;z-index:20;left:0;top:0;transform:translateX(-100%);transition:transform .2s;width:250px}nav.side.open{transform:none}.topbar{display:flex;align-items:center;gap:10px;background:var(--acc);color:#fff;padding:10px 14px;position:sticky;top:0;z-index:10}main{padding:16px 12px 60px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 16px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}.stat b{display:block;font-size:22px}.stat span{color:var(--mut);font-size:13px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:8px 0}
+.f{display:flex;flex-direction:column;gap:4px;min-width:140px}.f label{font-size:15px;color:var(--mut)}.f.grow{flex:1}
+input,select,textarea{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:8px 10px;min-height:44px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:0}
+textarea{min-height:64px;resize:vertical}input[type=checkbox],input[type=radio]{width:auto;min-height:0}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:9px;padding:8px 16px;cursor:pointer;font-weight:600;min-height:44px;white-space:nowrap}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc)}.btn.danger{background:var(--bad);color:#fff}.btn.sm{padding:4px 10px;min-height:30px;font-size:13px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--acc2);font-weight:600;white-space:nowrap}tr:last-child td{border-bottom:0}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.sub td{background:color-mix(in srgb,var(--acc2) 45%,transparent);font-size:13px}
+.badge{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}
+.b-ok{background:var(--okb);color:var(--ok)}.b-soon{background:var(--warnb);color:var(--warn)}.b-bad{background:var(--badb);color:var(--bad)}.b-info{background:var(--infob);color:var(--info)}.b-mut{background:var(--acc2);color:var(--mut)}
+.alert{border-radius:11px;padding:10px 14px;margin:8px 0;display:flex;gap:10px;align-items:flex-start;font-size:14px}
+.alert.w{background:var(--warnb);color:var(--warn)}.alert.d{background:var(--badb);color:var(--bad)}.alert.i{background:var(--infob);color:var(--info)}.alert.o{background:var(--okb);color:var(--ok)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:0 0 14px}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:9px 14px;cursor:pointer;color:var(--mut);font-weight:600}.tabs button.on{color:var(--acc);border-color:var(--acc)}
+.mut{color:var(--mut)}.right{margin-left:auto}.hide{display:none!important}.nowrap{white-space:nowrap}.mt{margin-top:14px}
+.ov{position:fixed;inset:0;background:rgba(20,22,16,.5);z-index:50;display:flex;align-items:flex-start;justify-content:center;padding:5vh 12px;overflow:auto}
+.dlg{background:var(--card);border-radius:16px;max-width:760px;width:100%;padding:20px 22px;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.dlg h2{margin:0 0 12px}.dlg .btns{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}.dlg pre{white-space:pre-wrap;font:inherit;margin:0}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#2b2f25;color:#fff;padding:10px 18px;border-radius:10px;z-index:60;max-width:90vw;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.login{max-width:440px;margin:7vh auto;padding:0 14px}.login .card{padding:24px}
+.chart{display:flex;gap:18px;align-items:flex-end;height:190px;padding:10px 4px 0}
+.chart .g{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}.chart .bars{display:flex;gap:3px;align-items:flex-end;height:150px}
+.chart .bar{width:16px;border-radius:4px 4px 0 0;min-height:2px}.chart .l{font-size:12px;color:var(--mut)}
+.legend{display:flex;gap:14px;font-size:13px;color:var(--mut);margin:6px 0}.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.hint{font-size:13px;color:var(--mut)}.err{color:var(--bad);font-size:13px}
+.lots td:first-child{padding-left:28px}
+details>summary{cursor:pointer;font-weight:600}
+@media print{nav.side,.topbar,.btn{display:none}}
+.cats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.chip{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 16px;cursor:pointer;font-weight:700;font-size:17px;text-align:left;min-height:60px}.chip small{display:block;font-weight:400;color:var(--mut);font-size:14px}.chip.on{border-color:var(--acc);background:var(--acc2)}.chip.add{border-style:dashed;color:var(--acc);display:flex;align-items:center}summary{cursor:pointer;color:var(--acc);margin:8px 0}
+.addrow td{background:var(--acc2)}.addrow input,.addrow select{min-width:70px}
+nav.side .brand{display:flex;align-items:center;gap:10px}nav.side .brand img{width:44px;height:44px;border-radius:10px;flex:none}
+</style></head><body><div id="app"></div>
+<script>
+'use strict';
+const LOGO = 'data:image/png;base64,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';
+class UserError extends Error {}
+const fail = m => { throw new UserError(m); };
+const Clock = { now: () => new Date() };
+const clone = o => JSON.parse(JSON.stringify(o));
+function nowIso() {
+  const d = new Date(Clock.now().getTime() + 7 * 3600000);
+  return d.toISOString().slice(0, 19) + '+07:00';
+}
+const today = () => nowIso().slice(0, 10);
+const dateOf = iso => iso.slice(0, 10);
+function addDays(ds, n) { const d = new Date(ds + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+function diffDays(a, b) { return Math.round((new Date(a + 'T00:00:00Z') - new Date(b + 'T00:00:00Z')) / 86400000); }
+function addMonths(ds, n) { const d = new Date(ds + 'T00:00:00Z'); d.setUTCMonth(d.getUTCMonth() + n); return d.toISOString().slice(0, 10); }
+function mondayOf(ds) { const d = new Date(ds + 'T00:00:00Z'); const w = (d.getUTCDay() + 6) % 7; d.setUTCDate(d.getUTCDate() - w); return d.toISOString().slice(0, 10); }
+const r3 = x => Math.round((x + Number.EPSILON) * 1e6) / 1e6;
+const snap = x => Math.abs(x) < 1e-4 ? 0 : r3(x);
+const money = (q, p) => Math.round(q * p);
+const isDate = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(new Date(s + 'T00:00:00Z'));
+const ci = s => String(s || '').trim().toLowerCase();
+function sha256(str) {
+  const bytes = new TextEncoder().encode(str);
+  const K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  const H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  const l = bytes.length, nb = ((l + 9 + 63) >> 6) << 6, m = new Uint8Array(nb);
+  m.set(bytes); m[l] = 0x80;
+  const dv = new DataView(m.buffer); dv.setUint32(nb - 4, (l * 8) >>> 0); dv.setUint32(nb - 8, Math.floor(l * 8 / 4294967296));
+  const rr = (x, n) => (x >>> n) | (x << (32 - n));
+  const w = new Uint32Array(64);
+  for (let i = 0; i < nb; i += 64) {
+    for (let t = 0; t < 16; t++) w[t] = dv.getUint32(i + t * 4);
+    for (let t = 16; t < 64; t++) { const s0 = rr(w[t-15],7) ^ rr(w[t-15],18) ^ (w[t-15] >>> 3), s1 = rr(w[t-2],17) ^ rr(w[t-2],19) ^ (w[t-2] >>> 10); w[t] = (w[t-16] + s0 + w[t-7] + s1) >>> 0; }
+    let [a,b,c,d,e,f,g,h] = H;
+    for (let t = 0; t < 64; t++) {
+      const S1 = rr(e,6) ^ rr(e,11) ^ rr(e,25), ch = (e & f) ^ (~e & g), t1 = (h + S1 + ch + K[t] + w[t]) >>> 0;
+      const S0 = rr(a,2) ^ rr(a,13) ^ rr(a,22), mj = (a & b) ^ (a & c) ^ (b & c), t2 = (S0 + mj) >>> 0;
+      h = g; g = f; f = e; e = (d + t1) >>> 0; d = c; c = b; b = a; a = (t1 + t2) >>> 0;
+    }
+    H[0] = (H[0] + a) >>> 0; H[1] = (H[1] + b) >>> 0; H[2] = (H[2] + c) >>> 0; H[3] = (H[3] + d) >>> 0;
+    H[4] = (H[4] + e) >>> 0; H[5] = (H[5] + f) >>> 0; H[6] = (H[6] + g) >>> 0; H[7] = (H[7] + h) >>> 0;
+  }
+  return H.map(x => x.toString(16).padStart(8, '0')).join('');
+}
+function memBackend() {
+  const m = new Map();
+  return { mem: true, getItem: k => m.has(k) ? m.get(k) : null, setItem: (k, v) => { m.set(k, String(v)); }, removeItem: k => { m.delete(k); }, keys: () => [...m.keys()] };
+}
+const Store = {
+  backend: memBackend(),
+  corrupt: {},
+  onError: m => {},
+  get(key) {
+    const raw = this.backend.getItem(key);
+    if (raw === null) return [];
+    try { return JSON.parse(raw); }
+    catch (e) { this.corrupt[key] = true; throw new Error('Dữ liệu hỏng: ' + key); }
+  },
+  rev() { return Number(this.backend.getItem('cong_rev') || 0); },
+  setMany(entries, loadedRev) {
+    if (this.rev() !== loadedRev) { this.onError('Dữ liệu đã đổi ở cửa sổ khác. Tải lại trang rồi làm lại.'); return false; }
+    const old = {};
+    try {
+      for (const k of Object.keys(entries)) {
+        if (this.corrupt[k]) throw new Error('Khóa hỏng, hãy khôi phục từ file sao lưu: ' + k);
+        old[k] = this.backend.getItem(k);
+        this.backend.setItem(k, JSON.stringify(entries[k]));
+      }
+      old.cong_rev = this.backend.getItem('cong_rev');
+      this.backend.setItem('cong_rev', String(loadedRev + 1));
+      return true;
+    } catch (e) {
+      for (const k of Object.keys(old)) { if (old[k] === null) this.backend.removeItem(k); else this.backend.setItem(k, old[k]); }
+      this.onError('Không lưu được, dữ liệu giữ nguyên như trước: ' + e.message);
+      return false;
+    }
+  },
+  newId(prefix, existing) {
+    let id;
+    do {
+      const r = crypto.getRandomValues(new Uint8Array(8));
+      id = prefix + '_' + Array.from(r, x => (x % 36).toString(36)).join('');
+    } while (existing.some(o => o.id === id));
+    return id;
+  },
+  usage() {
+    let n = 0;
+    for (const k of this.backend.keys()) if (k.startsWith('cong_')) n += k.length + String(this.backend.getItem(k)).length;
+    return n;
+  },
+  QUOTA: 5000000
+};
+const KEYMAP = { suppliers: 'cong_suppliers', categories: 'cong_categories', products: 'cong_products', receipts: 'cong_receipts', batches: 'cong_batches', usages: 'cong_usages', disposals: 'cong_disposals', stocktakes: 'cong_stocktakes', items: 'cong_stocktake_items', settings: 'cong_settings' };
+const DB = {
+  d: {}, rev: 0, ver: 0, I: null,
+  load() { for (const s in KEYMAP) this.d[s] = Store.get(KEYMAP[s]); this.rev = Store.rev(); this.ver++; this.I = null; },
+  commit(changes) {
+    const entries = {};
+    for (const s in changes) entries[KEYMAP[s]] = changes[s];
+    if (!Store.setMany(entries, this.rev)) fail('Không lưu được. Dữ liệu giữ nguyên như trước.');
+    Object.assign(this.d, changes); this.rev++; this.ver++; this.I = null;
+  }
+};
+function I() {
+  if (DB.I) return DB.I;
+  const d = DB.d, x = { prod: new Map(), cat: new Map(), sup: new Map(), rec: new Map(), bat: new Map(), st: new Map(), usB: new Map(), diB: new Map(), itB: new Map(), batP: new Map(), batR: new Map() };
+  d.products.forEach(o => x.prod.set(o.id, o)); d.categories.forEach(o => x.cat.set(o.id, o)); d.suppliers.forEach(o => x.sup.set(o.id, o));
+  d.receipts.forEach(o => x.rec.set(o.id, o)); d.batches.forEach(o => x.bat.set(o.id, o)); d.stocktakes.forEach(o => x.st.set(o.id, o));
+  const push = (m, k, v) => { if (!m.has(k)) m.set(k, []); m.get(k).push(v); };
+  d.batches.forEach(b => { push(x.batP, b.productId, b); push(x.batR, b.receiptId, b); });
+  d.usages.forEach(u => { if (u.status === 'active') push(x.usB, u.batchId, u); });
+  d.disposals.forEach(u => { if (u.status === 'active') push(x.diB, u.batchId, u); });
+  d.items.forEach(it => { const s = x.st.get(it.stocktakeId); if (s && s.status === 'closed' && it.diffQty != null) push(x.itB, it.batchId, it); });
+  return (DB.I = x);
+}
+const S = () => DB.d.settings[0];
+function stockOf(b, at) {
+  if (b.status === 'voided') return 0;
+  const x = I(); let s = b.qtyIn;
+  for (const u of x.usB.get(b.id) || []) if (!at || u.usedAt <= at) s -= u.qty;
+  for (const u of x.diB.get(b.id) || []) if (!at || u.disposedAt <= at) s -= u.qty;
+  for (const it of x.itB.get(b.id) || []) { const c = x.st.get(it.stocktakeId).closedAt; if (!at || c <= at) s += it.diffQty; }
+  return snap(s);
+}
+function stockAtDate(b, ds) {
+  if (b.status === 'voided') return 0;
+  const x = I(); const rc = x.rec.get(b.receiptId);
+  if (rc.receivedAt > ds) return 0;
+  let s = b.qtyIn;
+  for (const u of x.usB.get(b.id) || []) if (u.usedDate <= ds) s -= u.qty;
+  for (const u of x.diB.get(b.id) || []) if (dateOf(u.disposedAt) <= ds) s -= u.qty;
+  for (const it of x.itB.get(b.id) || []) if (dateOf(x.st.get(it.stocktakeId).closedAt) <= ds) s += it.diffQty;
+  return snap(s);
+}
+const recDate = b => I().rec.get(b.receiptId).receivedAt;
+function warnDaysFor(p) {
+  const c = I().cat.get(p.categoryId);
+  if (p.warnDays != null) return p.warnDays;
+  if (c && c.warnDays != null) return c.warnDays;
+  return c && c.type === 'longterm' ? S().warnDaysLongterm : S().warnDaysFresh;
+}
+function expStatus(b, ds) {
+  ds = ds || today();
+  if (!b.expDate) return 'ok';
+  const p = I().prod.get(b.productId);
+  if (ds > b.expDate) return 'expired';
+  if (ds >= addDays(b.expDate, -warnDaysFor(p))) return 'soon';
+  return 'ok';
+}
+const eligible = (b, D) => b.status === 'active' && stockOf(b) > 0 && recDate(b) <= D && (!b.expDate || D <= b.expDate);
+function fefoSort(a, b) {
+  if (!!a.expDate !== !!b.expDate) return a.expDate ? -1 : 1;
+  if (a.expDate !== b.expDate) return a.expDate < b.expDate ? -1 : 1;
+  const ra = recDate(a), rb = recDate(b);
+  if (ra !== rb) return ra < rb ? -1 : 1;
+  return a.createdAt < b.createdAt ? -1 : a.createdAt > b.createdAt ? 1 : 0;
+}
+function eligibleLots(pid, D) { return (I().batP.get(pid) || []).filter(b => eligible(b, D)).sort(fefoSort); }
+const availStock = (pid, D) => r3(eligibleLots(pid, D || today()).reduce((s, b) => s + stockOf(b), 0));
+function lowStock(p) { return p.status === 'active' && p.minStock > 0 && availStock(p.id) < p.minStock; }
+function decimalsOf(p) { return p.subUnit ? 6 : (p.unit === 'kg' || p.unit === 'l') ? 3 : 0; }
+function checkQty(q, p, label) {
+  label = label || 'Số lượng';
+  if (typeof q !== 'number' || !isFinite(q) || q <= 0) fail(label + ' phải lớn hơn 0.');
+  const dec = decimalsOf(p);
+  if (Math.abs(q * Math.pow(10, dec) - Math.round(q * Math.pow(10, dec))) > 1e-6) fail(label + (dec ? ' tối đa 3 chữ số thập phân.' : ' phải là số nguyên (đơn vị ' + p.unit + ').'));
+}
+
+/* ---------- quyền */
+const isMgr = u => u && u.role === 'manager';
+function needMgr(u) { if (!isMgr(u)) fail('Chức năng này chỉ dành cho Quản lý.'); }
+function needUser(u) { if (!u || !u.name) fail('Chưa đăng nhập.'); }
+
+/* ---------- dữ liệu mẫu & khởi tạo */
+function defaultSettings() {
+  return { id: 'main', warnDaysFresh: 2, warnDaysLongterm: 30, stocktakeFreshDays: 7, stocktakeLongtermDays: 30, staff: [], backdateMaxDays: 2, managerPinHash: null, managerPinSalt: null, schemaVersion: 2, lastBackupAt: null, lastArchiveAt: null };
+}
+function ensureSeed() {
+  if (DB.d.settings.length) return false;
+  const t = nowIso();
+  DB.commit({ settings: [defaultSettings()] });
+  return true;
+}
+
+/* ---------- Truy cập */
+const Auth = {
+  hasPin: () => !!S().managerPinHash,
+  checkPin(pin) { const s = S(); return !!s.managerPinHash && sha256(s.managerPinSalt + String(pin)) === s.managerPinHash; },
+  validPin: p => /^\d{4,8}$/.test(String(p)),
+  setPin(pin, oldPin) {
+    if (!this.validPin(pin)) fail('PIN gồm 4–8 chữ số.');
+    if (this.hasPin() && !this.checkPin(oldPin)) fail('PIN cũ không đúng.');
+    const salt = Array.from(crypto.getRandomValues(new Uint8Array(8)), x => x.toString(16).padStart(2, '0')).join('');
+    const s = clone(S()); s.managerPinSalt = salt; s.managerPinHash = sha256(salt + String(pin));
+    DB.commit({ settings: [s] });
+  },
+  addStaff(name, u, firstRun) {
+    if (!firstRun) needMgr(u);
+    name = String(name || '').trim();
+    if (name.length < 1 || name.length > 40) fail('Tên nhân viên 1–40 ký tự.');
+    const s = clone(S());
+    if (s.staff.some(n => ci(n) === ci(name))) fail('Tên đã có trong danh sách.');
+    s.staff.push(name); DB.commit({ settings: [s] });
+  },
+  removeStaff(name, u) {
+    needMgr(u);
+    const s = clone(S());
+    if (s.staff.length <= 1) fail('Danh sách nhân viên không được để trống.');
+    s.staff = s.staff.filter(n => n !== name); DB.commit({ settings: [s] });
+  }
+};
+
+/* ---------- Nhà cung cấp */
+const Sup = {
+  edit(id, f, u) {
+    
+    const arr = clone(DB.d.suppliers), s = arr.find(x => x.id === id); if (!s) fail('Không tìm thấy nhà cung cấp.');
+    checkSup(f, arr, id); Object.assign(s, { name: f.name.trim(), contact: (f.contact || '').trim(), phone: f.phone.trim(), address: (f.address || '').trim() });
+    DB.commit({ suppliers: arr });
+  },
+  add(f, u) {
+    const arr = clone(DB.d.suppliers); checkSup(f, arr, null);
+    arr.push({ id: Store.newId('s', arr), name: f.name.trim(), type: f.type || 'longterm', contact: (f.contact || '').trim(), phone: (f.phone || '').trim(), address: (f.address || '').trim(), status: 'active', createdAt: nowIso(), deactivatedAt: null });
+    DB.commit({ suppliers: arr });
+  },
+  replace(oldId, f, u) {
+    
+    const arr = clone(DB.d.suppliers), old = arr.find(x => x.id === oldId); if (!old || old.status !== 'active') fail('Nhà cung cấp cần đổi phải đang hoạt động.');
+    f.type = old.type; checkSup(f, arr, null);
+    old.status = 'inactive'; old.deactivatedAt = nowIso();
+    arr.push({ id: Store.newId('s', arr), name: f.name.trim(), type: old.type, contact: (f.contact || '').trim(), phone: f.phone.trim(), address: (f.address || '').trim(), status: 'active', createdAt: nowIso(), deactivatedAt: null });
+    DB.commit({ suppliers: arr });
+  }
+};
+function checkSup(f, arr, selfId) {
+  if (!f.name || !f.name.trim()) fail('Tên nhà cung cấp là bắt buộc.');
+  if (arr.some(x => x.id !== selfId && ci(x.name) === ci(f.name))) fail('Tên nhà cung cấp đã tồn tại.');
+  if ((f.phone || '').trim() && !/^\d{8,11}$/.test(f.phone.trim())) fail('Số điện thoại gồm 8–11 chữ số (hoặc để trống).');
+}
+
+/* ---------- Danh mục, sản phẩm */
+const Cat = {
+  save(f, u, id) {
+    
+    const arr = clone(DB.d.categories);
+    if (!f.name || !f.name.trim()) fail('Tên danh mục là bắt buộc.');
+    if (!['fresh', 'longterm'].includes(f.type)) fail('Chọn loại tươi hoặc lâu dài.');
+    if (arr.some(x => x.id !== id && ci(x.name) === ci(f.name))) fail('Tên danh mục đã tồn tại.');
+    const wd = f.warnDays === '' || f.warnDays == null ? null : Number(f.warnDays);
+    if (wd !== null && (!Number.isInteger(wd) || wd < 0)) fail('Ngưỡng cảnh báo là số nguyên ≥ 0 hoặc để trống.');
+    if (id) {
+      const c = arr.find(x => x.id === id);
+      if (c.type !== f.type && DB.d.products.some(p => p.categoryId === id)) fail('Không đổi loại khi danh mục đã có sản phẩm.');
+      Object.assign(c, { name: f.name.trim(), type: f.type, warnDays: wd });
+    } else arr.push({ id: Store.newId('c', arr), name: f.name.trim(), type: f.type, warnDays: wd, createdAt: nowIso() });
+    DB.commit({ categories: arr });
+  },
+  remove(id, u) {
+    
+    if (DB.d.products.some(p => p.categoryId === id)) fail('Chỉ xóa được danh mục chưa có sản phẩm.');
+    DB.commit({ categories: DB.d.categories.filter(c => c.id !== id) });
+  }
+};
+const Prod = {
+  save(f, u, id) {
+    
+    const arr = clone(DB.d.products);
+    if (!f.code || !f.code.trim()) fail('Mã sản phẩm là bắt buộc.');
+    if (!f.name || !f.name.trim()) fail('Tên sản phẩm là bắt buộc.');
+    if (arr.some(x => x.id !== id && ci(x.code) === ci(f.code))) fail('Mã sản phẩm đã tồn tại.');
+    if (!I().cat.get(f.categoryId)) fail('Chọn danh mục.');
+    if (!UNITS.includes(f.unit)) fail('Chọn đơn vị tính.');
+    const hasExpiry = f.hasExpiry !== false;
+    const num = (v, label, int, min) => { if (v === '' || v == null) return null; const n = Number(v); if (!isFinite(n) || n < min || (int && !Number.isInteger(n))) fail(label); return n; };
+    const shelf = hasExpiry ? num(f.shelfLifeDays, 'Số ngày hạn mặc định là số nguyên > 0.', true, 1) : null;
+    if (hasExpiry && shelf == null) fail('Sản phẩm có hạn phải có số ngày hạn mặc định (> 0).');
+    const refPrice = num(f.refPrice, 'Giá tham khảo là số nguyên ≥ 0.', true, 0);
+    const warn = num(f.warnDays, 'Ngưỡng cảnh báo là số nguyên ≥ 0.', true, 0);
+    const minStock = f.minStock === '' || f.minStock == null ? 0 : num(f.minStock, 'Tồn tối thiểu ≥ 0.', false, 0);
+    let subUnit = null, subPerUnit = null;
+    if (f.subUnit && f.subUnit.trim()) { subUnit = f.subUnit.trim(); subPerUnit = Number(f.subPerUnit); if (!(subPerUnit > 0)) fail('Hệ số quy đổi phải > 0 khi có đơn vị dùng.'); }
+    const rec = { code: f.code.trim(), name: f.name.trim(), categoryId: f.categoryId, unit: f.unit, hasExpiry, subUnit, subPerUnit, refPrice, shelfLifeDays: shelf, warnDays: warn, minStock };
+    if (id) {
+      const p = arr.find(x => x.id === id);
+      if (DB.d.batches.some(b => b.productId === id)) {
+        if (p.categoryId !== f.categoryId) { const a = I().cat.get(p.categoryId), b = I().cat.get(f.categoryId); if (a.type !== b.type) fail('Sản phẩm đã có lô nhập: không đổi sang danh mục khác loại.'); }
+        if (p.unit !== f.unit) fail('Sản phẩm đã có lô nhập: không đổi đơn vị tính.');
+        if (p.hasExpiry !== hasExpiry) fail('Sản phẩm đã có lô nhập: không đổi trạng thái có hạn.');
+      }
+      Object.assign(p, rec);
+    } else arr.push(Object.assign({ id: Store.newId('p', arr), status: 'active', createdAt: nowIso() }, rec));
+    DB.commit({ products: arr });
+  },
+  setStatus(id, status, u) {
+    
+    const arr = clone(DB.d.products); arr.find(p => p.id === id).status = status; DB.commit({ products: arr });
+  }
+};
+
+/* ---------- Nhập hàng */
+function suppForProduct(p, sup) { const c = I().cat.get(p.categoryId); return !!c; }
+function validateLine(l, p, receivedAt, tdy, label) {
+  if (!p) fail(label + ': chọn sản phẩm.');
+  if (p.status !== 'active') fail(label + ': sản phẩm đã ngừng.');
+  checkQty(l.qty, p, label + ': số lượng');
+  if (!Number.isInteger(l.unitPrice) || l.unitPrice <= 0) fail(label + ': đơn giá là số nguyên > 0.');
+  if (l.mfgDate && !isDate(l.mfgDate)) fail(label + ': ngày sản xuất không hợp lệ.');
+  if (p.hasExpiry) {
+    if (!isDate(l.expDate)) fail(label + ': HSD bắt buộc với sản phẩm có hạn.');
+    if (l.expDate < receivedAt) fail(label + ': HSD không được trước ngày nhập.');
+    if (l.mfgDate && l.expDate < l.mfgDate) fail(label + ': HSD không được trước ngày sản xuất.');
+    if (l.expDate < tdy) fail(label + ': HSD không được trước hôm nay (hàng đã hết hạn không nhập).');
+  } else if (l.expDate) fail(label + ': sản phẩm không có hạn, để trống HSD.');
+}
+const Receive = {
+  hasDuplicateInvoice(supplierId, invoiceNo) {
+    const n = ci(invoiceNo); if (!n || !supplierId) return false;
+    return DB.d.receipts.some(r => r.supplierId === supplierId && ci(r.invoiceNo) === n);
+  },
+  suggestExp(p, receivedAt) { return p && p.hasExpiry && p.shelfLifeDays ? addDays(receivedAt, p.shelfLifeDays) : ''; },
+  create(f, u) { // f: {source, supplierId, externalName, externalReason, receivedAt, invoiceNo, note, issueNote, lines}
+    needUser(u);
+    const tdy = today(); const ext = f.source === 'external';
+    if (!isDate(f.receivedAt)) fail('Chọn ngày nhập.');
+    if (f.receivedAt > tdy) fail('Ngày nhập không được sau hôm nay.');
+    let sup = null;
+    if (ext) {
+      if (!f.externalName || f.externalName.trim().length < 1 || f.externalName.trim().length > 80) fail('Nơi mua gồm 1–80 ký tự.');
+      if (!f.externalReason || f.externalReason.trim().length < 5) fail('Lý do mua ngoài tối thiểu 5 ký tự.');
+    } else {
+      sup = I().sup.get(f.supplierId);
+      if (!sup || sup.status !== 'active') fail('Chọn nhà cung cấp đang hoạt động.');
+    }
+    if (!f.lines || !f.lines.length) fail('Cần ít nhất 1 dòng hàng.');
+    f.lines.forEach((l, i) => {
+      const p = I().prod.get(l.productId);
+      validateLine(l, p, f.receivedAt, tdy, 'Dòng ' + (i + 1));
+      if (!ext && !suppForProduct(p, sup)) fail('Dòng ' + (i + 1) + ': sản phẩm không cùng loại với nhà cung cấp.');
+    });
+    const recs = clone(DB.d.receipts), bats = clone(DB.d.batches), t = nowIso();
+    const ymd = f.receivedAt.replace(/-/g, '').slice(2);
+    const nn = recs.filter(r => r.receivedAt === f.receivedAt).length + 1;
+    const rc = { id: Store.newId('r', recs), code: 'PN-' + ymd + '-' + String(nn).padStart(2, '0'), supplierId: ext ? null : sup.id, receivedAt: f.receivedAt, invoiceNo: (f.invoiceNo || '').trim() || null, note: (f.note || '').trim() || null, issueNote: (f.issueNote || '').trim() || null, sourceType: ext ? 'external' : 'supplier', externalName: ext ? f.externalName.trim() : null, externalReason: ext ? f.externalReason.trim() : null, reviewStatus: ext ? 'pending' : 'none', reviewedAt: null, reviewedBy: null, createdAt: t, createdBy: u.name };
+    recs.push(rc);
+    f.lines.forEach(l => bats.push({ id: Store.newId('b', bats), receiptId: rc.id, productId: l.productId, qtyIn: l.qty, unitPrice: l.unitPrice, mfgDate: l.mfgDate || null, expDate: l.expDate || null, status: 'active', createdAt: t, createdBy: u.name, updatedAt: null, updatedBy: null, priceHistory: null, voidedAt: null, voidedBy: null, voidReason: null }));
+    DB.commit({ receipts: recs, batches: bats });
+    return rc;
+  },
+  hasActivity(batchId) { const x = I(); return (x.usB.get(batchId) || []).length + (x.diB.get(batchId) || []).length + (x.itB.get(batchId) || []).length > 0; },
+  edit(batchId, f, u) {
+    needMgr(u);
+    const bats = clone(DB.d.batches), b = bats.find(x => x.id === batchId); if (!b) fail('Không tìm thấy lô.');
+    if (b.status === 'voided') fail('Lô đã hủy nhập.');
+    const phat = this.hasActivity(batchId), p = I().prod.get(b.productId), rcv = I().rec.get(b.receiptId).receivedAt;
+    if (f.productId && f.productId !== b.productId) { if (phat) fail('Lô đã phát sinh, không đổi sản phẩm. Hãy hoàn tác bản ghi liên quan trước.'); }
+    const prodNew = f.productId ? I().prod.get(f.productId) : p;
+    const nl = { qty: f.qtyIn != null ? Number(f.qtyIn) : b.qtyIn, unitPrice: f.unitPrice != null ? Number(f.unitPrice) : b.unitPrice, mfgDate: b.mfgDate, expDate: f.expDate !== undefined ? (f.expDate || null) : b.expDate };
+    const tdy = today();
+    checkQty(nl.qty, prodNew, 'Số lượng');
+    if (!Number.isInteger(nl.unitPrice) || nl.unitPrice <= 0) fail('Đơn giá là số nguyên > 0.');
+    if (prodNew.hasExpiry) {
+      if (!isDate(nl.expDate)) fail('HSD bắt buộc với sản phẩm có hạn.');
+      if (nl.expDate < rcv) fail('HSD không được trước ngày nhập.');
+      if (nl.mfgDate && nl.expDate < nl.mfgDate) fail('HSD không được trước ngày sản xuất.');
+      if (nl.expDate !== b.expDate && nl.expDate < tdy && stockOf(b) > 0) fail('HSD mới không được trước hôm nay.');
+    } else if (nl.expDate) fail('Sản phẩm không có hạn.');
+    const reason = (f.reason || '').trim();
+    if (phat && reason.length < 5) fail('Lô đã phát sinh: bắt buộc nhập lý do (≥ 5 ký tự).');
+    if (r3(stockOf(b) + (nl.qty - b.qtyIn)) < 0) fail('Số lượng mới làm tồn lô bị âm.');
+    const ch = {};
+    if (nl.unitPrice !== b.unitPrice && phat) { b.priceHistory = (b.priceHistory || []).concat([{ at: nowIso(), by: u.name, from: b.unitPrice, to: nl.unitPrice, reason }]); }
+    const priceChanged = nl.unitPrice !== b.unitPrice;
+    Object.assign(b, { qtyIn: nl.qty, unitPrice: nl.unitPrice, expDate: nl.expDate, productId: prodNew.id, updatedAt: nowIso(), updatedBy: u.name });
+    ch.batches = bats;
+    if (priceChanged) { // tính lại tiền mọi bản ghi của lô (R9)
+      const us = clone(DB.d.usages), ds = clone(DB.d.disposals), its = clone(DB.d.items);
+      us.filter(x => x.batchId === batchId).forEach(x => { x.unitPrice = nl.unitPrice; x.amount = money(x.qty, nl.unitPrice); });
+      ds.filter(x => x.batchId === batchId).forEach(x => { x.unitPrice = nl.unitPrice; x.amount = money(x.qty, nl.unitPrice); });
+      its.filter(x => x.batchId === batchId).forEach(x => { x.unitPrice = nl.unitPrice; if (x.diffQty != null) x.diffAmount = money(x.diffQty, nl.unitPrice); });
+      ch.usages = us; ch.disposals = ds; ch.items = its;
+    }
+    DB.commit(ch);
+  },
+  voidBatch(batchId, reason, u) {
+    needMgr(u);
+    const bats = clone(DB.d.batches), b = bats.find(x => x.id === batchId); if (!b) fail('Không tìm thấy lô.');
+    if (b.status === 'voided') fail('Lô đã được hủy nhập.');
+    if (this.hasActivity(batchId)) fail('Lô đã có xuất dùng, hủy hoặc điều chỉnh kiểm kê: hoàn tác các bản ghi đó trước khi hủy nhập.');
+    if (!reason || reason.trim().length < 5) fail('Bắt buộc nhập lý do (≥ 5 ký tự).');
+    Object.assign(b, { status: 'voided', voidedAt: nowIso(), voidedBy: u.name, voidReason: reason.trim() });
+    DB.commit({ batches: bats });
+  },
+  review(receiptId, u) {
+    needMgr(u);
+    const recs = clone(DB.d.receipts), r = recs.find(x => x.id === receiptId);
+    if (!r || r.reviewStatus !== 'pending') fail('Lần nhập không ở trạng thái chờ xem lại.');
+    Object.assign(r, { reviewStatus: 'reviewed', reviewedAt: nowIso(), reviewedBy: u.name });
+    DB.commit({ receipts: recs });
+  }
+};
+
+/* ---------- Xuất dùng */
+function latestCountDate(pid) {
+  let m = null;
+  for (const it of DB.d.items) if (it.productId === pid && it.countedAt) { const st = I().st.get(it.stocktakeId); if (st && st.status !== 'cancelled') { const d = dateOf(it.countedAt); if (!m || d > m) m = d; } }
+  return m;
+}
+const Usage = {
+  toStockQty(p, inputQty, inputUnit) {
+    if (p.subUnit && inputUnit === p.subUnit) return r3(inputQty / p.subPerUnit);
+    return Number(inputQty);
+  },
+  checkDate(p, D, u) {
+    const tdy = today();
+    if (!isDate(D)) fail('Chọn ngày dùng.');
+    if (D > tdy) fail('Ngày dùng không được sau hôm nay.');
+    if (!isMgr(u) && diffDays(tdy, D) > S().backdateMaxDays) fail('Nhân viên chỉ ghi bù tối đa ' + S().backdateMaxDays + ' ngày. Hãy nhờ Quản lý.');
+    const lc = latestCountDate(p.id);
+    if (lc && D < lc) fail('Ngày dùng không được trước ngày kiểm kê (' + lc + ') của sản phẩm này.');
+  },
+  preview(pid, qty, D) {
+    const lots = eligibleLots(pid, D); let need = qty; const allocs = [];
+    for (const b of lots) { if (need <= 0) break; const q = Math.min(need, stockOf(b)); allocs.push({ batchId: b.id, qty: r3(q) }); need = r3(need - q); }
+    return { allocs, shortage: need > 0 ? need : 0, lots };
+  },
+  save(f, u) { // f: {productId, qty (đơn vị tồn), inputQty, inputUnit, usedDate, allocs:[{batchId,qty}], note}
+    needUser(u);
+    const p = I().prod.get(f.productId); if (!p) fail('Chọn sản phẩm.');
+    checkQty(f.qty, p);
+    const D = f.usedDate || today(); this.checkDate(p, D, u);
+    const allocs = f.allocs && f.allocs.length ? f.allocs : this.preview(p.id, f.qty, D).allocs;
+    const sum = r3(allocs.reduce((s, a) => s + a.qty, 0));
+    if (sum !== r3(f.qty)) fail('Tổng phân bổ (' + sum + ') khác số lượng xuất (' + f.qty + ').');
+    const lots = eligibleLots(p.id, D);
+    let skipped = false;
+    const used = new Set();
+    for (const a of allocs) {
+      const b = I().bat.get(a.batchId);
+      if (!b || b.productId !== p.id) fail('Lô không thuộc sản phẩm.');
+      if (used.has(b.id)) fail('Một lô xuất hai lần trong cùng lần ghi.'); used.add(b.id);
+      if (b.status !== 'active') fail('Lô đã hủy nhập.');
+      if (b.expDate && D > b.expDate) fail('Lô đã hết hạn vào ngày dùng, không được xuất dùng.');
+      if (recDate(b) > D) fail('Ngày dùng không được trước ngày nhập của lô.');
+      if (!(a.qty > 0)) fail('Số lượng phân bổ phải > 0.');
+      if (a.qty > stockOf(b)) fail('Số lượng vượt tồn của lô ' + (b.expDate || 'không hạn') + '.');
+    }
+    const rankOf = id => lots.findIndex(b => b.id === id);
+    const maxRank = Math.max(...allocs.map(a => rankOf(a.batchId)));
+    lots.forEach((b, i) => { if (!used.has(b.id) && i < maxRank) skipped = true; });
+    const us = clone(DB.d.usages), t = nowIso();
+    allocs.forEach(a => {
+      const b = I().bat.get(a.batchId);
+      us.push({ id: Store.newId('u', us), batchId: b.id, productId: p.id, qty: r3(a.qty), unitPrice: b.unitPrice, amount: money(a.qty, b.unitPrice), usedAt: t, usedDate: D, inputQty: f.inputQty != null ? Number(f.inputQty) : null, inputUnit: f.inputUnit || null, skippedOlderLot: skipped, note: (f.note || '').trim() || null, status: 'active', createdBy: u.name, voidedAt: null, voidedBy: null, voidReason: null });
+    });
+    DB.commit({ usages: us });
+    return { skipped };
+  }
+};
+
+/* ---------- Hoàn tác */
+function canVoid(rec, kind, u) {
+  const at = kind === 'usage' ? rec.usedAt : rec.disposedAt;
+  if (rec.status !== 'active') return 'Bản ghi đã hoàn tác.';
+  if (isMgr(u)) { /* quyền rộng nhất */ }
+  else if (rec.createdBy !== u.name) return 'Chỉ Quản lý hoàn tác bản ghi của người khác.';
+  else if (dateOf(at) !== today()) return 'Sau ngày ghi chỉ Quản lý được hoàn tác.';
+  for (const it of DB.d.items) if (it.productId === rec.productId && it.diffQty != null && I().st.get(it.stocktakeId).status === 'closed' && it.countedAt && at <= it.countedAt) return 'Bản ghi nằm trước mốc đếm của kiểm kê đã chốt: sửa bằng kiểm kê mới.';
+  return null;
+}
+function voidRecord(kind, id, reason, u) {
+  needUser(u);
+  const key = kind === 'usage' ? 'usages' : 'disposals';
+  const arr = clone(DB.d[key]), r = arr.find(x => x.id === id); if (!r) fail('Không tìm thấy bản ghi.');
+  const e = canVoid(r, kind, u); if (e) fail(e);
+  if (!reason || reason.trim().length < 5) fail('Bắt buộc nhập lý do (≥ 5 ký tự).');
+  Object.assign(r, { status: 'voided', voidedAt: nowIso(), voidedBy: u.name, voidReason: reason.trim() });
+  DB.commit({ [key]: arr });
+}
+
+/* ---------- Tiêu hủy */
+const Disp = {
+  reasonsFor(p) { const c = I().cat.get(p.categoryId); return c && c.type === 'fresh' ? ['expired', 'surplus', 'damaged'] : ['expired', 'damaged']; },
+  todayList() { // lô cần hủy hôm nay
+    const tdy = today(), out = [];
+    DB.d.batches.forEach(b => {
+      if (b.status !== 'active') return; const q = stockOf(b); if (q <= 0) return;
+      const p = I().prod.get(b.productId), c = I().cat.get(p.categoryId);
+      const exp = expStatus(b, tdy) === 'expired';
+      if (exp) out.push({ batch: b, product: p, qty: q, why: 'expired' });
+      else if (c.type === 'fresh') out.push({ batch: b, product: p, qty: q, why: 'fresh' });
+    });
+    return out.sort((a, b) => (a.batch.expDate || 'z') < (b.batch.expDate || 'z') ? -1 : 1);
+  },
+  save(f, u) { // f: {batchId, qty, reason, note}
+    needUser(u);
+    const b = I().bat.get(f.batchId); if (!b || b.status !== 'active') fail('Chọn lô còn hiệu lực.');
+    const p = I().prod.get(b.productId);
+    checkQty(f.qty, p);
+    if (f.qty > stockOf(b)) fail('Số lượng hủy vượt tồn của lô.');
+    if (!f.reason) fail('Chọn lý do hủy.');
+    if (!this.reasonsFor(p).includes(f.reason)) fail('Lý do "Dư thừa" chỉ dùng cho trái cây.');
+    if (f.reason === 'damaged' && !(f.note || '').trim()) fail('Hư hỏng: bắt buộc ghi chú.');
+    const ds = clone(DB.d.disposals);
+    const rec = { id: Store.newId('d', ds), batchId: b.id, productId: p.id, qty: r3(f.qty), reason: f.reason, unitPrice: b.unitPrice, amount: money(f.qty, b.unitPrice), disposedAt: nowIso(), note: (f.note || '').trim() || null, status: 'active', reviewStatus: f.reason === 'expired' ? 'none' : 'pending', reviewedAt: null, reviewedBy: null, createdBy: u.name, voidedAt: null, voidedBy: null, voidReason: null };
+    ds.push(rec); DB.commit({ disposals: ds }); return rec;
+  },
+  review(ids, u) {
+    needMgr(u);
+    const ds = clone(DB.d.disposals); let n = 0;
+    ds.forEach(d => { if (ids.includes(d.id) && d.reviewStatus === 'pending') { d.reviewStatus = 'reviewed'; d.reviewedAt = nowIso(); d.reviewedBy = u.name; n++; } });
+    if (!n) fail('Không có khoản nào chờ xem lại trong lựa chọn.');
+    DB.commit({ disposals: ds }); return n;
+  }
+};
+
+/* ---------- Kiểm kê */
+const Stk = {
+  open() { return DB.d.stocktakes.find(s => s.status === 'open') || null; },
+  create(scope, note, u) {
+    needMgr(u);
+    if (!['fresh', 'longterm', 'all'].includes(scope)) fail('Chọn phạm vi kiểm kê.');
+    if (this.open()) fail('Đã có đợt kiểm kê đang mở (' + this.open().code + '). Hãy chốt hoặc hủy đợt đó.');
+    const lots = DB.d.batches.filter(b => { if (b.status !== 'active' || stockOf(b) <= 0) return false; const p = I().prod.get(b.productId), c = I().cat.get(p.categoryId); return scope === 'all' || c.type === scope; });
+    if (!lots.length) fail('Không có lô nào còn tồn trong phạm vi này.');
+    const sts = clone(DB.d.stocktakes), its = clone(DB.d.items), t = nowIso();
+    const nn = sts.filter(s => dateOf(s.createdAt) === dateOf(t)).length + 1;
+    const st = { id: Store.newId('k', sts), code: 'KK-' + dateOf(t).replace(/-/g, '').slice(2) + '-' + String(nn).padStart(2, '0'), scope, status: 'open', note: (note || '').trim() || null, createdAt: t, createdBy: u.name, closedAt: null, closedBy: null, cancelledAt: null, cancelledBy: null, cancelReason: null };
+    sts.push(st);
+    lots.forEach(b => its.push({ id: Store.newId('i', its), stocktakeId: st.id, batchId: b.id, productId: b.productId, qtySystem: null, unitPrice: b.unitPrice, qtyCounted: null, countedBy: null, countedAt: null, countMode: 'batch', diffQty: null, diffAmount: null, note: null }));
+    DB.commit({ stocktakes: sts, items: its }); return st;
+  },
+  itemsOf: id => DB.d.items.filter(i => i.stocktakeId === id),
+  /* nhập số đếm: entries = [{itemId, qty}] (từng lô) hoặc [{productId, total}] (gộp theo sản phẩm, FEFO) */
+  count(stId, entries, u) {
+    needUser(u);
+    const st = I().st.get(stId); if (!st || st.status !== 'open') fail('Đợt kiểm kê không còn mở.');
+    const its = clone(DB.d.items), t = nowIso();
+    for (const e of entries) {
+      if (e.itemId) {
+        const it = its.find(x => x.id === e.itemId && x.stocktakeId === stId); if (!it) fail('Không tìm thấy dòng kiểm kê.');
+        checkCount(e.qty, I().prod.get(it.productId));
+        Object.assign(it, { qtyCounted: r3(e.qty), countedBy: u.name, countedAt: t, countMode: 'batch' });
+      } else {
+        const rows = its.filter(x => x.stocktakeId === stId && x.productId === e.productId); if (!rows.length) fail('Sản phẩm không thuộc đợt kiểm kê.');
+        const p = I().prod.get(e.productId); checkCount(e.total, p);
+        rows.sort((a, b) => fefoSort(I().bat.get(a.batchId), I().bat.get(b.batchId)));
+        let left = r3(e.total);
+        rows.forEach((it, i) => {
+          const sys = stockOf(I().bat.get(it.batchId), t);
+          const q = i === rows.length - 1 ? left : Math.min(left, sys);
+          left = r3(left - q);
+          Object.assign(it, { qtyCounted: r3(q), countedBy: u.name, countedAt: t, countMode: 'product' });
+        });
+      }
+    }
+    DB.commit({ items: its });
+  },
+  /* tính chênh lệch tại mốc đếm (chưa ghi) */
+  diffs(stId) {
+    return this.itemsOf(stId).map(it => {
+      const b = I().bat.get(it.batchId);
+      if (it.qtyCounted == null) return Object.assign({}, it, { calc: null });
+      const sys = stockOf(b, it.countedAt), diff = r3(it.qtyCounted - sys);
+      return Object.assign({}, it, { calc: { qtySystem: sys, diffQty: diff, diffAmount: money(diff, b.unitPrice) } });
+    });
+  },
+  setNote(itemId, note, u) {
+    needUser(u);
+    const its = clone(DB.d.items), it = its.find(x => x.id === itemId); if (!it) fail('Không tìm thấy dòng.');
+    it.note = (note || '').trim() || null; DB.commit({ items: its });
+  },
+  recount(stId, itemIds, u) {
+    needMgr(u);
+    const its = clone(DB.d.items);
+    its.forEach(it => { if (it.stocktakeId === stId && itemIds.includes(it.id)) Object.assign(it, { qtyCounted: null, countedBy: null, countedAt: null, note: null }); });
+    DB.commit({ items: its });
+  },
+  problems(stId) { // điều kiện chốt
+    const out = [];
+    this.diffs(stId).forEach(r => {
+      const b = I().bat.get(r.batchId), p = I().prod.get(r.productId), name = p.name + ' (lô HSD ' + (b.expDate || 'không hạn') + ')';
+      if (!r.calc) { out.push(name + ': chưa có số đếm.'); return; }
+      if (r.calc.diffQty !== 0 && !r.note) out.push(name + ': dòng lệch cần ghi chú lý do.');
+      if (r3(stockOf(b) + r.calc.diffQty) < 0) out.push(name + ': sau điều chỉnh tồn lô bị âm, cần đếm lại.');
+    });
+    return out;
+  },
+  close(stId, u) {
+    needMgr(u);
+    const st = I().st.get(stId); if (!st || st.status !== 'open') fail('Đợt kiểm kê không còn mở.');
+    const pr = this.problems(stId); if (pr.length) fail('Chưa chốt được:\n' + pr.join('\n'));
+    const calc = this.diffs(stId), its = clone(DB.d.items), sts = clone(DB.d.stocktakes);
+    its.filter(i => i.stocktakeId === stId).forEach(it => { const c = calc.find(x => x.id === it.id).calc; Object.assign(it, c); });
+    Object.assign(sts.find(s => s.id === stId), { status: 'closed', closedAt: nowIso(), closedBy: u.name });
+    DB.commit({ items: its, stocktakes: sts });
+  },
+  cancel(stId, reason, u) {
+    needMgr(u);
+    if (!reason || reason.trim().length < 5) fail('Bắt buộc nhập lý do hủy đợt (≥ 5 ký tự).');
+    const st = I().st.get(stId); if (!st || st.status !== 'open') fail('Đợt kiểm kê không còn mở.');
+    const sts = clone(DB.d.stocktakes); Object.assign(sts.find(s => s.id === stId), { status: 'cancelled', cancelledAt: nowIso(), cancelledBy: u.name, cancelReason: reason.trim() });
+    DB.commit({ stocktakes: sts });
+  },
+  reminders() {
+    const tdy = today(), out = [];
+    for (const [type, days, label] of [['fresh', S().stocktakeFreshDays, 'hàng tươi'], ['longterm', S().stocktakeLongtermDays, 'hàng lâu dài']]) {
+      const hasStock = DB.d.batches.some(b => b.status === 'active' && stockOf(b) > 0 && I().cat.get(I().prod.get(b.productId).categoryId).type === type);
+      if (!hasStock) continue;
+      const closed = DB.d.stocktakes.filter(s => s.status === 'closed' && (s.scope === type || s.scope === 'all')).map(s => dateOf(s.closedAt)).sort().pop();
+      const ref = closed || null;
+      if (!ref) out.push('Chưa kiểm kê ' + label + ' lần nào (chu kỳ ' + days + ' ngày).');
+      else if (diffDays(tdy, ref) >= days) out.push('Đến hạn kiểm kê ' + label + ': lần gần nhất ' + ref + ' (chu kỳ ' + days + ' ngày).');
+    }
+    return out;
+  }
+};
+function checkCount(q, p) {
+  if (typeof q !== 'number' || !isFinite(q) || q < 0) fail('Số đếm phải là số ≥ 0.');
+  const dec = decimalsOf(p);
+  if (Math.abs(q * Math.pow(10, dec) - Math.round(q * Math.pow(10, dec))) > 1e-6) fail('Số đếm của ' + p.name + (dec ? ' tối đa 3 chữ số thập phân.' : ' phải là số nguyên.'));
+}
+
+/* ---------- Thống kê */
+function events() { // mọi bản ghi tiền theo ngày, đã loại voided / lô hủy
+  const x = I(), out = { imp: [], use: [], dis: [], adj: [] };
+  DB.d.batches.forEach(b => { if (b.status !== 'active') return; const rc = x.rec.get(b.receiptId), p = x.prod.get(b.productId); out.imp.push({ date: rc.receivedAt, qty: b.qtyIn, amount: money(b.qtyIn, b.unitPrice), b, p, rc }); });
+  DB.d.usages.forEach(u => { if (u.status !== 'active') return; const b = x.bat.get(u.batchId); out.use.push({ date: u.usedDate, qty: u.qty, amount: u.amount, b, p: x.prod.get(u.productId), rc: x.rec.get(b.receiptId) }); });
+  DB.d.disposals.forEach(u => { if (u.status !== 'active') return; const b = x.bat.get(u.batchId); out.dis.push({ date: dateOf(u.disposedAt), qty: u.qty, amount: u.amount, b, p: x.prod.get(u.productId), rc: x.rec.get(b.receiptId), reason: u.reason }); });
+  DB.d.items.forEach(it => { if (it.diffQty == null) return; const st = x.st.get(it.stocktakeId); if (!st || st.status !== 'closed') return; const b = x.bat.get(it.batchId); out.adj.push({ date: dateOf(st.closedAt), qty: it.diffQty, amount: it.diffAmount, b, p: x.prod.get(it.productId), rc: x.rec.get(b.receiptId), st }); });
+  return out;
+}
+function groupKey(e, mode) {
+  if (mode === 'day') return e.date;
+  if (mode === 'week') return mondayOf(e.date);
+  if (mode === 'month') return e.date.slice(0, 7);
+  if (mode === 'supplier') return e.rc.supplierId ? (I().sup.get(e.rc.supplierId) || {}).name : 'Mua ngoài';
+  if (mode === 'category') return (I().cat.get(e.p.categoryId)||{name:'(không rõ)'}).name;
+  return 'Tổng';
+}
+const Stats = {
+  summary(from, to, mode) {
+    if (!isDate(from) || !isDate(to)) fail('Chọn khoảng ngày.');
+    if (from > to) fail('"Từ ngày" không được sau "đến ngày".');
+    const ev = events(), rows = new Map();
+    const row = k => { if (!rows.has(k)) rows.set(k, { key: k, imp: 0, use: 0, dis: 0, loss: 0, gain: 0 }); return rows.get(k); };
+    const inR = e => e.date >= from && e.date <= to;
+    ev.imp.filter(inR).forEach(e => row(groupKey(e, mode)).imp += e.amount);
+    ev.use.filter(inR).forEach(e => row(groupKey(e, mode)).use += e.amount);
+    ev.dis.filter(inR).forEach(e => row(groupKey(e, mode)).dis += e.amount);
+    ev.adj.filter(inR).forEach(e => { const r = row(groupKey(e, mode)); if (e.amount < 0) r.loss += -e.amount; else r.gain += e.amount; });
+    const list = [...rows.values()].sort((a, b) => a.key < b.key ? -1 : 1);
+    const tot = list.reduce((t, r) => ({ imp: t.imp + r.imp, use: t.use + r.use, dis: t.dis + r.dis, loss: t.loss + r.loss, gain: t.gain + r.gain }), { imp: 0, use: 0, dis: 0, loss: 0, gain: 0 });
+    const ratioA = tot.imp > 0 ? tot.dis / tot.imp : null, den = tot.use + tot.dis + tot.loss, ratioB = den > 0 ? tot.dis / den : null;
+    return { rows: list, tot, ratioA, ratioB };
+  },
+  monthly(from, to) { return this.summary(from, to, 'month'); },
+  /* Báo cáo Nhập – Xuất – Tồn */
+  nxt(from, to) {
+    if (!isDate(from) || !isDate(to)) fail('Chọn khoảng ngày.');
+    if (from > to) fail('"Từ ngày" không được sau "đến ngày".');
+    const ev = events(), prev = addDays(from, -1), rows = [];
+    const byP = new Map();
+    DB.d.products.forEach(p => byP.set(p.id, { p, openQ: 0, openA: 0, impQ: 0, impA: 0, useQ: 0, useA: 0, disQ: 0, disA: 0, adjQ: 0, adjA: 0, closeQ: 0, closeA: 0 }));
+    const add = (list, k, qk, ak) => list.forEach(e => {
+      const r = byP.get(e.p.id);
+      if (e.date < from) { const s = k === 'imp' || k === 'adj' ? 1 : -1; r.openQ += s * e.qty; r.openA += s * e.amount; }
+      else if (e.date <= to) { r[qk] += e.qty; r[ak] += e.amount; }
+    });
+    add(ev.imp, 'imp', 'impQ', 'impA'); add(ev.use, 'use', 'useQ', 'useA'); add(ev.dis, 'dis', 'disQ', 'disA'); add(ev.adj, 'adj', 'adjQ', 'adjA');
+    // tồn cuối độc lập: từ tồn từng lô tại ngày `to`
+    DB.d.batches.forEach(b => { const r = byP.get(b.productId), q = stockAtDate(b, to); r.closeQ += q; r.closeA += money(q, b.unitPrice); });
+    byP.forEach(r => {
+      r.openQ = r3(r.openQ); r.closeQ = r3(r.closeQ);
+      r.calcQ = r3(r.openQ + r.impQ - r.useQ - r.disQ + r.adjQ);
+      r.calcA = r.openA + r.impA - r.useA - r.disA + r.adjA;
+      r.diffQ = r3(r.closeQ - r.calcQ); r.roundA = r.closeA - r.calcA;
+      if (r.openQ || r.impQ || r.useQ || r.disQ || r.adjQ || r.closeQ || r.openA || r.impA) rows.push(r);
+    });
+    rows.sort((a, b) => a.p.code < b.p.code ? -1 : 1);
+    return { rows, balanced: rows.every(r => r.diffQ === 0) };
+  },
+  chart(months) { // 6 tháng gần nhất
+    const t = today(), end = t.slice(0, 7), arr = [];
+    for (let i = months - 1; i >= 0; i--) { const d = new Date(end + '-01T00:00:00Z'); d.setUTCMonth(d.getUTCMonth() - i); arr.push(d.toISOString().slice(0, 7)); }
+    const r = this.summary(arr[0] + '-01', t, 'month'), m = new Map(r.rows.map(x => [x.key, x]));
+    return arr.map(k => Object.assign({ key: k, imp: 0, use: 0, dis: 0 }, m.get(k) || {}));
+  }
+};
+function toCsv(head, rows) {
+  const q = v => { v = v == null ? '' : String(v); return /[",\n;]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  return '\ufeff' + [head, ...rows].map(r => r.map(q).join(',')).join('\r\n');
+}
+
+/* ---------- Sao lưu, khôi phục, lưu trữ */
+const BackupApp = 'cong-kho';
+const Backup = {
+  exportAll() { const data = {}; for (const s in KEYMAP) data[KEYMAP[s]] = clone(DB.d[s]); return { app: BackupApp, schemaVersion: S().schemaVersion, exportedAt: nowIso(), data }; },
+  markBackup(u) { needMgr(u); const s = clone(S()); s.lastBackupAt = nowIso(); DB.commit({ settings: [s] }); },
+  validate(obj) {
+    const err = [];
+    if (!obj || typeof obj !== 'object' || obj.app !== BackupApp) return ['File không phải bản sao lưu của Cộng Kho (thiếu app = "cong-kho").'];
+    if (!Number.isInteger(obj.schemaVersion) || obj.schemaVersion < 1 || obj.schemaVersion > 2) return ['schemaVersion không hợp lệ (hỗ trợ 1–2).'];
+    const d = obj.data; if (!d || typeof d !== 'object') return ['Thiếu phần data.'];
+    for (const k of Object.values(KEYMAP)) if (!Array.isArray(d[k])) err.push('Khóa ' + k + ' phải là mảng.');
+    if (err.length) return err;
+    const ids = {}; for (const s in KEYMAP) { ids[s] = new Set(); for (const o of d[KEYMAP[s]]) { if (!o || typeof o !== 'object' || typeof o.id !== 'string') { err.push(KEYMAP[s] + ': có bản ghi thiếu id.'); break; } ids[s].add(o.id); } }
+    if (err.length) return err;
+    const need = (key, fields, label) => d[key].forEach(o => fields.forEach(([f, t]) => { if (typeof o[f] !== t && !(t === 'number' && typeof o[f] === 'number')) err.push(label + ' ' + o.id + ': trường ' + f + ' sai kiểu.'); }));
+    need('cong_suppliers', [['name', 'string'], ['type', 'string'], ['status', 'string']], 'Nhà cung cấp');
+    need('cong_categories', [['name', 'string'], ['type', 'string']], 'Danh mục');
+    need('cong_products', [['name', 'string'], ['code', 'string'], ['unit', 'string']], 'Sản phẩm');
+    need('cong_batches', [['qtyIn', 'number'], ['unitPrice', 'number'], ['status', 'string']], 'Lô');
+    need('cong_usages', [['qty', 'number'], ['amount', 'number']], 'Xuất dùng');
+    need('cong_disposals', [['qty', 'number'], ['amount', 'number']], 'Hủy');
+    const fk = (key, f, set, label) => d[key].forEach(o => { if (!ids[set].has(o[f])) err.push(label + ' ' + o.id + ': ' + f + ' trỏ tới bản ghi không tồn tại.'); });
+    fk('cong_products', 'categoryId', 'categories', 'Sản phẩm'); fk('cong_batches', 'receiptId', 'receipts', 'Lô'); fk('cong_batches', 'productId', 'products', 'Lô');
+    fk('cong_usages', 'batchId', 'batches', 'Xuất dùng'); fk('cong_disposals', 'batchId', 'batches', 'Hủy');
+    fk('cong_stocktake_items', 'batchId', 'batches', 'Dòng kiểm kê'); fk('cong_stocktake_items', 'stocktakeId', 'stocktakes', 'Dòng kiểm kê');
+    d.cong_receipts.forEach(r => { if (r.supplierId && !ids.suppliers.has(r.supplierId)) err.push('Lần nhập ' + r.id + ': supplierId trỏ tới bản ghi không tồn tại.'); });
+    if (d.cong_settings.length !== 1) err.push('cong_settings phải có đúng 1 bản ghi.');
+    return err.slice(0, 15);
+  },
+  summary(obj) { const o = {}; for (const s in KEYMAP) o[s] = obj.data[KEYMAP[s]].length; return o; },
+  migrate(obj) { // bản 1 → 2: bổ sung trường mới
+    const d = clone(obj.data);
+    const rev = (arr, f) => arr.forEach(o => { for (const k in f) if (!(k in o)) o[k] = typeof f[k] === 'function' ? f[k](o) : f[k]; });
+    rev(d.cong_receipts, { sourceType: 'supplier', externalName: null, externalReason: null, reviewStatus: 'none', reviewedAt: null, reviewedBy: null, issueNote: null });
+    rev(d.cong_usages, { usedDate: o => dateOf(o.usedAt), inputQty: null, inputUnit: null });
+    rev(d.cong_disposals, { reviewStatus: 'none', reviewedAt: null, reviewedBy: null });
+    rev(d.cong_products, { hasExpiry: true, subUnit: null, subPerUnit: null });
+    rev(d.cong_stocktake_items, { countedBy: null, countedAt: null, countMode: 'batch' });
+    rev(d.cong_settings, { staff: [], backdateMaxDays: 2, schemaVersion: 2 });
+    d.cong_settings.forEach(s => s.schemaVersion = 2);
+    return d;
+  },
+  restore(obj, u) {
+    needMgr(u);
+    const e = this.validate(obj); if (e.length) fail('File sai:\n' + e.join('\n'));
+    const d = obj.schemaVersion < 2 ? this.migrate(obj) : obj.data, ch = {};
+    for (const s in KEYMAP) ch[s] = d[KEYMAP[s]];
+    DB.commit(ch);
+  },
+  archivePlan(cutoff, u) {
+    needMgr(u);
+    if (!isDate(cutoff)) fail('Chọn mốc ngày.');
+    if (cutoff > addMonths(today(), -3)) fail('Mốc lưu trữ phải cách hôm nay ít nhất 3 tháng (≤ ' + addMonths(today(), -3) + ').');
+    if (Stk.open()) fail('Đang có đợt kiểm kê mở, hãy chốt hoặc hủy trước.');
+    const bs = DB.d.batches.filter(b => (b.status === 'voided' || stockOf(b) <= 0) && recDate(b) < cutoff);
+    const bid = new Set(bs.map(b => b.id));
+    const us = DB.d.usages.filter(x => bid.has(x.batchId)), ds = DB.d.disposals.filter(x => bid.has(x.batchId)), its = DB.d.items.filter(x => bid.has(x.batchId));
+    const remainingByRec = new Map(); DB.d.batches.forEach(b => { if (!bid.has(b.id)) remainingByRec.set(b.receiptId, true); });
+    const rcs = DB.d.receipts.filter(r => !remainingByRec.has(r.id) && DB.d.batches.some(b => b.receiptId === r.id));
+    const itemsLeft = new Set(DB.d.items.filter(x => !bid.has(x.batchId)).map(x => x.stocktakeId));
+    const sts = DB.d.stocktakes.filter(s => s.status !== 'open' && !itemsLeft.has(s.id) && DB.d.items.some(i => i.stocktakeId === s.id));
+    const size = JSON.stringify([bs, us, ds, its, rcs, sts]).length;
+    return { cutoff, batches: bs, usages: us, disposals: ds, items: its, receipts: rcs, stocktakes: sts, size };
+  },
+  archiveFile(plan) { return { app: BackupApp + '-archive', cutoff: plan.cutoff, createdAt: nowIso(), data: { batches: plan.batches, usages: plan.usages, disposals: plan.disposals, stocktake_items: plan.items, receipts: plan.receipts, stocktakes: plan.stocktakes } }; },
+  archiveApply(plan, u) {
+    needMgr(u);
+    const rm = (arr, del) => { const s = new Set(del.map(x => x.id)); return arr.filter(x => !s.has(x.id)); };
+    const s = clone(S()); s.lastArchiveAt = nowIso();
+    DB.commit({ batches: rm(DB.d.batches, plan.batches), usages: rm(DB.d.usages, plan.usages), disposals: rm(DB.d.disposals, plan.disposals), items: rm(DB.d.items, plan.items), receipts: rm(DB.d.receipts, plan.receipts), stocktakes: rm(DB.d.stocktakes, plan.stocktakes), settings: [s] });
+  },
+  updateSettings(f, u) {
+    needMgr(u);
+    const s = clone(S()), iv = (v, min, label) => { const n = Number(v); if (!Number.isInteger(n) || n < min) fail(label); return n; };
+    s.warnDaysFresh = iv(f.warnDaysFresh, 0, 'Ngưỡng hàng tươi là số nguyên ≥ 0.'); s.warnDaysLongterm = iv(f.warnDaysLongterm, 0, 'Ngưỡng hàng lâu dài là số nguyên ≥ 0.');
+    s.stocktakeFreshDays = iv(f.stocktakeFreshDays, 1, 'Chu kỳ kiểm kê hàng tươi là số nguyên ≥ 1.'); s.stocktakeLongtermDays = iv(f.stocktakeLongtermDays, 1, 'Chu kỳ kiểm kê hàng lâu dài là số nguyên ≥ 1.');
+    s.backdateMaxDays = iv(f.backdateMaxDays, 0, 'Số ngày ghi bù là số nguyên ≥ 0.');
+    DB.commit({ settings: [s] });
+  }
+};
+function storageWarning() { const used = Store.usage(); return { used, pct: used / Store.QUOTA, warn: used / Store.QUOTA >= 0.8 }; }
+
+if (typeof module !== 'undefined') module.exports = { UserError, Clock, Store, DB, I, S, nowIso, today, addDays, diffDays, addMonths, mondayOf, r3, money, sha256, stockOf, stockAtDate, expStatus, availStock, lowStock, eligibleLots, fefoSort, ensureSeed, Auth, Sup, Cat, Prod, Receive, Usage, canVoid, voidRecord, Disp, Stk, Stats, Backup, toCsv, memBackend, clone, warnDaysFor, decimalsOf, storageWarning, latestCountDate, dateOf };
+
+/* ===== Cộng Kho – giao diện (View) ===== */
+const $ = (s, r) => (r || document).querySelector(s);
+function h(tag, props, ...kids) {
+  const el = document.createElement(tag);
+  for (const k in props || {}) {
+    const v = props[k];
+    if (v == null || v === false) continue;
+    if (k === 'class') el.className = v;
+    else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+    else if (k === 'value') el.value = v;
+    else if (k === 'checked' || k === 'disabled' || k === 'selected') el[k] = !!v;
+    else el.setAttribute(k, v === true ? '' : v);
+  }
+  const add = c => { if (c == null || c === false) return; if (Array.isArray(c)) c.forEach(add); else el.append(c.nodeType ? c : document.createTextNode(String(c))); };
+  kids.forEach(add);
+  return el;
+}
+const vnd = n => (Math.round(n)).toLocaleString('vi-VN') + ' đ';
+const num = n => (Math.round(n * 1000) / 1000).toLocaleString('vi-VN', { maximumFractionDigits: 3 });
+const fmtD = s => s ? s.slice(8, 10) + '/' + s.slice(5, 7) + '/' + s.slice(0, 4) : '';
+const fmtT = s => s ? fmtD(s) + ' ' + s.slice(11, 16) : '';
+const qtyU = (q, p) => num(q) + ' ' + p.unit + (p.subUnit && p.subPerUnit ? ' (≈ ' + num(q * p.subPerUnit) + ' ' + p.subUnit + ')' : '');
+const UNITS = ['kg', 'l', 'hộp', 'gói', 'cái', 'chai', 'lon', 'thùng', 'túi'], SUBS = ['', 'g', 'ml', 'quả', 'gói', 'cái', 'ly', 'lát', 'viên'];
+const defSub = u => u === 'kg' ? ['g', 1000] : u === 'l' ? ['ml', 1000] : ['', '']; 
+const REASON = { expired: 'Hết hạn', surplus: 'Dư thừa', damaged: 'Hư hỏng' };
+const SCOPE = { fresh: 'Hàng tươi', longterm: 'Hàng lâu dài', all: 'Tất cả' };
+const badgeOf = s => ({ ok: ['b-ok', 'Còn hạn'], soon: ['b-soon', 'Sắp hết hạn'], expired: ['b-bad', 'Hết hạn'] })[s];
+const badge = (cls, t) => h('span', { class: 'badge ' + cls }, t);
+const expBadge = b => { if (!b.expDate) return badge('b-mut', 'Không hạn'); const [c, t] = badgeOf(expStatus(b)); return badge(c, t); };
+
+/* ----- phiên */
+let SES = null, memSes = null;
+const sesGet = () => { try { return JSON.parse(sessionStorage.getItem('cong_session')); } catch (e) { return memSes; } };
+const sesSet = v => { memSes = v; try { if (v) sessionStorage.setItem('cong_session', JSON.stringify(v)); else sessionStorage.removeItem('cong_session'); } catch (e) {} };
+const MGR = () => SES && SES.role === 'manager';
+
+/* ----- hộp thoại */
+function modal(title, body, buttons, opts) {
+  return new Promise(res => {
+    const close = v => { ov.remove(); res(v); };
+    const btns = (buttons || [{ t: 'Đóng', v: null, ghost: true }]).map(b => h('button', { class: 'btn' + (b.ghost ? ' ghost' : '') + (b.danger ? ' danger' : ''), onclick: () => { if (b.check && !b.check(ov)) return; close(typeof b.v === 'function' ? b.v(ov) : b.v); } }, b.t));
+    const ov = h('div', { class: 'ov', role: 'dialog', 'aria-modal': 'true' }, h('div', { class: 'dlg', style: opts && opts.wide ? 'max-width:980px' : null }, h('h2', null, title), body, h('div', { class: 'btns' }, btns)));
+    document.body.append(ov);
+    const first = ov.querySelector('input,select,textarea,button.btn'); if (first) first.focus();
+  });
+}
+const alertBox = (msg, title) => modal(title || 'Thông báo', h('pre', null, msg), [{ t: 'Đã hiểu', v: true }]);
+const confirmBox = (msg, okText, danger) => modal('Xác nhận', h('pre', null, msg), [{ t: 'Hủy', v: false, ghost: true }, { t: okText || 'Đồng ý', v: true, danger }]);
+async function askReason(title, label, min) {
+  const ta = h('textarea', { placeholder: 'Tối thiểu ' + (min || 5) + ' ký tự' }), err = h('div', { class: 'err' });
+  const r = await modal(title, h('div', null, h('div', { class: 'f' }, h('label', null, label || 'Lý do'), ta), err),
+    [{ t: 'Hủy', v: null, ghost: true }, { t: 'Xác nhận', v: () => ta.value.trim(), check: () => { if (ta.value.trim().length < (min || 5)) { err.textContent = 'Cần tối thiểu ' + (min || 5) + ' ký tự.'; return false; } return true; } }]);
+  return r;
+}
+function toast(msg) { const t = h('div', { class: 'toast' }, msg); document.body.append(t); setTimeout(() => t.remove(), 3200); }
+Store.onError = m => { alertBox(m, 'Không ghi được'); };
+
+/* chạy một thao tác; lỗi nghiệp vụ hiện hộp thoại; thành công thì vẽ lại */
+async function run(fn, okMsg) {
+  try { const r = await fn(); if (okMsg) toast(okMsg); render(); return r === undefined ? true : r; }
+  catch (e) {
+    if (e instanceof UserError) await alertBox(e.message, 'Chưa thực hiện được');
+    else { console.error(e); await alertBox('Lỗi không mong đợi: ' + e.message, 'Lỗi'); }
+    render(); return false;
+  }
+}
+
+/* tải file; trong khung xem trước (iframe) trình duyệt chặn tải nên hiện nội dung để sao chép */
+function saveFile(name, text, mime) {
+  let framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (!framed) {
+    try {
+      const a = h('a', { href: URL.createObjectURL(new Blob([text], { type: mime || 'text/plain' })), download: name });
+      document.body.append(a); a.click(); a.remove(); toast('Đã tải về: ' + name); return;
+    } catch (e) {}
+  }
+  const ta = h('textarea', { readonly: true, style: 'min-height:240px;font-family:monospace;font-size:12px' }); ta.value = text;
+  modal('Nội dung file ' + name, h('div', null, h('p', { class: 'hint' }, 'Trình duyệt đang chặn tải file trực tiếp. Bấm Sao chép rồi dán vào một file .' + name.split('.').pop() + ' trên máy.'), ta),
+    [{ t: 'Đóng', v: null, ghost: true }, { t: 'Sao chép', v: () => { ta.select(); try { navigator.clipboard.writeText(text).then(() => toast('Đã sao chép')); } catch (e) { document.execCommand && document.execCommand('copy'); } return false; }, check: () => { ta.select(); try { navigator.clipboard.writeText(text).then(() => toast('Đã sao chép')); } catch (e) {} return false; } }], { wide: true });
+}
+
+/* ----- tiện ích form */
+const F = (label, input, cls) => h('div', { class: 'f ' + (cls || '') }, h('label', null, label), input);
+const inp = (v, o) => h('input', Object.assign({ value: v == null ? '' : v }, o));
+function table(head, rows, o) {
+  o = o || {};
+  return h('div', { class: 'tablewrap' }, h('table', null, h('thead', null, h('tr', null, head.map(x => typeof x === 'string' ? h('th', null, x) : h('th', { class: x.n ? 'n' : null }, x.t)))), h('tbody', null, rows.length ? rows : h('tr', null, h('td', { colspan: head.length, class: 'mut' }, o.empty || 'Chưa có dữ liệu.')))));
+}
+const tabs = (items, cur, set) => h('div', { class: 'tabs' }, items.map(([k, t]) => h('button', { class: k === cur ? 'on' : '', onclick: () => set(k) }, t)));
+const V = {}; // trạng thái từng màn hình (giữ khi vẽ lại)
+const monthStart = () => today().slice(0, 8) + '01';
+
+/* ===== Khung ứng dụng ===== */
+const NAV = [['home', '🏠', 'Trang chủ'], ['suppliers', '🚚', 'Nguồn hàng'], ['catalog', '🗂️', 'Danh mục & Sản phẩm'], ['receive', '📥', 'Nhập hàng'], ['stock', '📦', 'Tồn kho'], ['usage', '☕', 'Xuất dùng'], ['disposal', '🗑️', 'Tiêu hủy'], ['stocktake', '📝', 'Kiểm kê'], ['stats', '📊', 'Thống kê', 1], ['settings', '⚙️', 'Cài đặt', 1]];
+let SCREEN = 'home';
+function go(s) { SCREEN = s; try { history.replaceState(null, '', '#' + s); } catch (e) {} const n = $('nav.side'); if (n) n.classList.remove('open'); render(); window.scrollTo(0, 0); }
+function render() {
+  const root = $('#app'); root.textContent = '';
+  if (!DB.d.settings.length) { root.append(h('div', { class: 'login' }, 'Đang khởi tạo…')); return; }
+  if (!SES) { root.append(loginScreen()); return; }
+  if (!MGR() && NAV.find(n => n[0] === SCREEN && n[3])) SCREEN = 'home';
+  const nav = h('nav.side'.split('.')[0], { class: 'side' },
+    h('div', { class: 'brand' }, h('img', { src: LOGO, alt: 'Cộng' }), h('div', null, 'Cộng Kho', h('small', null, 'Quản lý kho Cộng Cà Phê'))),
+    NAV.filter(n => !n[3] || MGR()).map(n => h('a', { class: SCREEN === n[0] ? 'on' : '', onclick: () => go(n[0]) }, h('span', null, n[1]), n[2])),
+    h('div', { class: 'who' }, h('div', null, '👤 ', h('b', null, SES.name)), h('div', { style: 'opacity:.8' }, MGR() ? 'Quản lý' : 'Nhân viên'),
+      h('a', { style: 'padding:6px 0;margin-top:6px', onclick: () => { sesSet(null); SES = null; render(); } }, '↩ Đăng xuất')));
+  const top = h('div', { class: 'topbar' }, h('button', { class: 'btn ghost', style: 'color:#fff;border-color:#fff', onclick: () => nav.classList.toggle('open') }, '☰'), h('b', null, 'Cộng Kho'));
+  let body;
+  try { body = SCREENS[SCREEN](); } catch (e) { console.error(e); body = h('div', { class: 'alert d' }, 'Không hiển thị được màn hình: ' + e.message); }
+  const memWarn = Store.backend.mem ? h('div', { class: 'alert w' }, '⚠ Trình duyệt này không cho lưu dữ liệu lâu dài (đang dùng bộ nhớ tạm). Dữ liệu sẽ mất khi đóng trang. Hãy mở bằng file .html trên máy cửa hàng để lưu vào localStorage, và thường xuyên sao lưu JSON.') : null;
+  root.append(nav, h('div', { style: 'flex:1;min-width:0' }, top, h('main', null, memWarn, body)));
+}
+
+/* ===== Đăng nhập ===== */
+let pinFails = 0, lockUntil = 0;
+function loginScreen() {
+  const s = S(), box = h('div', { class: 'card' });
+  const wrap = h('div', { class: 'login' }, h('div', { style: 'text-align:center' }, h('img', { src: LOGO, alt: 'Cộng', style: 'width:110px;height:110px;border-radius:18px;box-shadow:0 2px 10px rgba(0,0,0,.15)' })), h('h1', { style: 'text-align:center' }, 'Cộng Kho'), h('p', { class: 'sub', style: 'text-align:center' }, 'Quản lý kho Cộng Cà Phê'), box);
+  if (!s.staff.length) { // lần đầu
+    const name = inp('', { placeholder: 'Tên của bạn', maxlength: 40 }), p1 = inp('', { type: 'password', inputmode: 'numeric', maxlength: 8 }), p2 = inp('', { type: 'password', inputmode: 'numeric', maxlength: 8 });
+    box.append(h('h2', { style: 'margin-top:0' }, 'Thiết lập lần đầu'), h('p', { class: 'hint' }, 'Chưa có dữ liệu. Nhập tên Quản lý và đặt mã PIN (4–8 chữ số). Sau đó thêm nhân viên ở Cài đặt.'),
+      F('Tên Quản lý', name), F('Mã PIN', p1), F('Nhập lại PIN', p2),
+      h('button', { class: 'btn mt', onclick: () => run(() => { if (p1.value !== p2.value) fail('Hai lần nhập PIN không khớp.'); Auth.addStaff(name.value, null, true); Auth.setPin(p1.value); SES = { name: name.value.trim(), role: 'manager' }; sesSet(SES); SCREEN = 'home'; }) }, 'Bắt đầu'));
+    return wrap;
+  }
+  V.login = V.login || { role: 'staff', name: s.staff[0] };
+  const L = V.login, sel = h('select', { onchange: e => L.name = e.target.value }, s.staff.map(n => h('option', { value: n, selected: n === L.name }, n)));
+  const pin = inp('', { type: 'password', inputmode: 'numeric', maxlength: 8, placeholder: 'Mã PIN' }), pin2 = inp('', { type: 'password', inputmode: 'numeric', maxlength: 8, placeholder: 'Nhập lại PIN' });
+  const pinBox = h('div', { class: L.role === 'manager' ? '' : 'hide' }, !Auth.hasPin() ? [h('p', { class: 'hint' }, 'Chưa có mã PIN Quản lý, hãy đặt mã (4–8 chữ số).'), F('Đặt mã PIN', pin), F('Nhập lại PIN', pin2)] : F('Mã PIN Quản lý', pin));
+  const roleRadio = (v, t) => h('label', { style: 'display:flex;gap:6px;align-items:center;cursor:pointer' }, h('input', { type: 'radio', name: 'role', checked: L.role === v, onchange: () => { L.role = v; pinBox.classList.toggle('hide', v !== 'manager'); } }), t);
+  const enter = () => run(() => {
+    if (L.role === 'manager') {
+      if (Date.now() < lockUntil) fail('Sai PIN quá 5 lần. Thử lại sau ' + Math.ceil((lockUntil - Date.now()) / 1000) + ' giây.');
+      if (!Auth.hasPin()) { if (pin.value !== pin2.value) fail('Hai lần nhập PIN không khớp.'); Auth.setPin(pin.value); }
+      else if (!Auth.checkPin(pin.value)) { if (++pinFails >= 5) { lockUntil = Date.now() + 30000; pinFails = 0; fail('Sai PIN 5 lần, khóa 30 giây.'); } fail('Sai mã PIN.'); }
+      pinFails = 0;
+    }
+    SES = { name: L.name, role: L.role }; sesSet(SES); SCREEN = (location.hash || '#home').slice(1); if (!SCREENS[SCREEN]) SCREEN = 'home'; V.login = null;
+  });
+  [pin, pin2].forEach(x => x.addEventListener('keydown', e => { if (e.key === 'Enter') enter(); }));
+  box.append(F('Tên', sel), h('div', { class: 'row' }, roleRadio('staff', 'Nhân viên'), roleRadio('manager', 'Quản lý')), pinBox, h('button', { class: 'btn mt', style: 'width:100%', onclick: enter }, 'Vào ứng dụng'),
+    h('p', { class: 'hint mt' }, 'Lưu ý: chọn tên chỉ để ghi nhật ký, không phải biện pháp bảo mật (ứng dụng chạy trên một máy, không có máy chủ).'));
+  return wrap;
+}
+
+/* ===== Trang chủ ===== */
+function lotName(b) { const p = I().prod.get(b.productId); return p.name + ' · lô HSD ' + (b.expDate ? fmtD(b.expDate) : 'không hạn'); }
+function homeScreen() {
+  const tdy = today(), st = Stats.summary(tdy, tdy, 'day').tot;
+  const lots = DB.d.batches.filter(b => b.status === 'active' && stockOf(b) > 0 && b.expDate);
+  const expd = lots.filter(b => expStatus(b) === 'expired').sort((a, b) => a.expDate < b.expDate ? -1 : 1);
+  const soon = lots.filter(b => expStatus(b) === 'soon').sort((a, b) => a.expDate < b.expDate ? -1 : 1);
+  const low = DB.d.products.filter(lowStock);
+  const todo = Disp.todayList().length, rem = Stk.reminders(), sw = storageWarning();
+  const pendD = DB.d.disposals.filter(d => d.status === 'active' && d.reviewStatus === 'pending').length, pendR = DB.d.receipts.filter(r => r.reviewStatus === 'pending').length;
+  const lotRow = b => h('tr', null, h('td', null, lotName(b)), h('td', { class: 'n' }, qtyU(stockOf(b), I().prod.get(b.productId))), h('td', null, fmtD(b.expDate)), h('td', null, expBadge(b)));
+  const day = DB.d.usages.filter(u => u.status === 'active' && u.usedDate === tdy).length;
+  return h('div', null, h('h1', null, 'Trang chủ'), h('p', { class: 'sub' }, 'Hôm nay ' + fmtD(tdy)),
+    sw.warn ? h('div', { class: 'alert d' }, '⚠ Bộ nhớ trình duyệt đã dùng ' + Math.round(sw.pct * 100) + '%. ' + (MGR() ? 'Hãy sao lưu và lưu trữ dữ liệu cũ ở Cài đặt.' : 'Báo Quản lý để lưu trữ dữ liệu cũ.')) : null,
+    rem.map(t => h('div', { class: 'alert i' }, '📝 ' + t, MGR() ? h('a', { class: 'right', style: 'cursor:pointer;text-decoration:underline', onclick: () => go('stocktake') }, 'Tạo đợt') : null)),
+    todo ? h('div', { class: 'alert w' }, '🗑️ ' + todo + ' lô cần xem xét tiêu hủy hôm nay.', h('a', { class: 'right', style: 'cursor:pointer;text-decoration:underline', onclick: () => { V.dispTab = 'today'; go('disposal'); } }, 'Mở danh sách')) : null,
+    MGR() && (pendD || pendR) ? h('div', { class: 'alert i' }, '👀 Chờ xem lại: ' + pendD + ' khoản hủy, ' + pendR + ' lần nhập mua ngoài.', h('a', { class: 'right', style: 'cursor:pointer;text-decoration:underline', onclick: () => { V.dispTab = 'review'; go('disposal'); } }, 'Xem')) : null,
+    h('div', { class: 'grid' },
+      h('div', { class: 'stat' }, h('b', null, MGR() ? vnd(st.imp) : DB.d.receipts.filter(r => r.receivedAt === tdy).length + ' lần'), h('span', null, MGR() ? 'Tiền nhập hôm nay' : 'Lần nhập hôm nay')),
+      h('div', { class: 'stat' }, h('b', null, MGR() ? vnd(st.use) : day + ' bản ghi'), h('span', null, MGR() ? 'Tiền xuất dùng hôm nay' : 'Xuất dùng hôm nay')),
+      h('div', { class: 'stat' }, h('b', null, MGR() ? vnd(st.dis) : DB.d.disposals.filter(d => d.status === 'active' && dateOf(d.disposedAt) === tdy).length + ' khoản'), h('span', null, MGR() ? 'Tiền hủy hôm nay' : 'Tiêu hủy hôm nay'))),
+    h('h2', null, '⛔ Đã hết hạn (' + expd.length + ')'), table(['Lô', { t: 'Tồn', n: 1 }, 'HSD', 'Trạng thái'], expd.map(lotRow), { empty: 'Không có lô hết hạn.' }),
+    h('h2', null, '⏳ Sắp hết hạn (' + soon.length + ')'), table(['Lô', { t: 'Tồn', n: 1 }, 'HSD', 'Trạng thái'], soon.map(lotRow), { empty: 'Không có lô sắp hết hạn.' }),
+    h('h2', null, '📉 Tồn thấp (' + low.length + ')'), table(['Sản phẩm', { t: 'Tồn khả dụng', n: 1 }, { t: 'Tối thiểu', n: 1 }], low.map(p => h('tr', null, h('td', null, p.name), h('td', { class: 'n' }, qtyU(availStock(p.id), p)), h('td', { class: 'n' }, qtyU(p.minStock, p)))), { empty: 'Không có sản phẩm tồn thấp.' }));
+}
+
+/* ===== Nguồn hàng ===== */
+function supplierForm(s, replacing) {
+  const f = { name: replacing ? '' : s.name, contact: replacing ? '' : s.contact, phone: replacing ? '' : s.phone, address: replacing ? '' : s.address };
+  const els = { name: inp(f.name), contact: inp(f.contact), phone: inp(f.phone, { maxlength: 10, inputmode: 'numeric' }), address: inp(f.address) };
+  return { els, body: h('div', { class: 'row' }, F('Tên nhà cung cấp *', els.name, 'grow'), F('Số điện thoại', els.phone), F('Người liên hệ', els.contact), F('Địa chỉ', els.address, 'grow')), get: () => ({ name: els.name.value, contact: els.contact.value, phone: els.phone.value, address: els.address.value }) };
+}
+function suppliersScreen() {
+  const act = DB.d.suppliers.filter(s => s.status === 'active'), old = DB.d.suppliers.filter(s => s.status !== 'active');
+  const row = s => h('tr', null, h('td', null, h('b', null, s.name)), h('td', null, '—'), h('td', null, s.contact || '—'), h('td', null, s.phone), h('td', null, s.address || '—'),
+    s.status === 'active' ? (true ? h('td', { class: 'nowrap' }, h('button', { class: 'btn sm ghost', onclick: async () => { const f = supplierForm(s); if (await modal('Sửa nhà cung cấp', f.body, [{ t: 'Hủy', v: false, ghost: true }, { t: 'Lưu', v: true }])) run(() => Sup.edit(s.id, f.get(), SES), 'Đã lưu'); } }, 'Sửa'), ' ',
+      h('button', { class: 'btn sm ghost', onclick: async () => { const f = supplierForm(s, true); if (await modal('Đổi nhà cung cấp: ' + s.name, h('div', null, h('p', { class: 'hint' }, 'Nhà cung cấp mới cùng loại thay thế; bên cũ chuyển sang "ngừng" trong cùng một lần ghi, lịch sử vẫn giữ.'), f.body), [{ t: 'Hủy', v: false, ghost: true }, { t: 'Đổi', v: true }])) run(() => Sup.replace(s.id, f.get(), SES), 'Đã đổi nhà cung cấp'); } }, 'Đổi NCC')) : h('td', null)) : h('td', { class: 'mut' }, 'Ngừng ' + fmtD(dateOf(s.deactivatedAt || s.createdAt))));
+  return h('div', null, h('div', { class: 'row' }, h('h1', { style: 'margin:0' }, 'Nguồn hàng'), h('button', { class: 'btn right', onclick: () => supDialog() }, '+ Thêm nhà cung cấp')), h('p', { class: 'sub' }, 'Thêm các nhà cung cấp bạn hay nhập hàng. Hàng mua đột xuất ghi ở Nhập hàng → nguồn "Mua ngoài".'),
+    table(['Tên', 'Loại hàng', 'Liên hệ', 'SĐT', 'Địa chỉ', 'Thao tác'], act.map(row)),
+    h('h2', null, 'Đã ngừng'), table(['Tên', 'Loại hàng', 'Liên hệ', 'SĐT', 'Địa chỉ', 'Ghi chú'], old.map(row), { empty: 'Chưa có nhà cung cấp nào ngừng.' }));
+}
+
+/* ===== Danh mục & sản phẩm ===== */
+async function catDialog(c) {
+  const name = inp(c ? c.name : ''), type = h('select', { disabled: c && DB.d.products.some(p => p.categoryId === c.id) }, h('option', { value: 'fresh', selected: c && c.type === 'fresh' }, 'Tươi'), h('option', { value: 'longterm', selected: !c || c.type === 'longterm' }, 'Lâu dài')), warn = inp(c && c.warnDays != null ? c.warnDays : '', { type: 'number', min: 0, placeholder: 'Trống = theo cài đặt' });
+  if (await modal(c ? 'Sửa danh mục' : 'Thêm danh mục', h('div', { class: 'row' }, F('Tên *', name, 'grow'), F('Loại *', type), F('Ngưỡng cảnh báo (ngày)', warn)), [{ t: 'Hủy', v: false, ghost: true }, { t: 'Lưu', v: true }]))
+    await run(() => Cat.save({ name: name.value, type: type.value, warnDays: warn.value }, SES, c && c.id), 'Đã lưu danh mục');
+}
+function autoCode(name) {
+  const base = (String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toUpperCase().replace(/[^A-Z0-9]+/g, '').slice(0, 8)) || 'SP';
+  let c = base, n = 1; while (DB.d.products.some(p => ci(p.code) === ci(c))) c = base + (++n);
+  return c;
+}
+async function supDialog() {
+  const f = supplierForm({ name: '', contact: '', phone: '', address: '' });
+  if (await modal('Thêm nhà cung cấp', f.body, [{ t: 'Hủy', v: false, ghost: true }, { t: 'Lưu', v: true }])) await run(() => Sup.add(f.get(), SES), 'Đã thêm nhà cung cấp');
+}
+async function prodDialog(p, preCat) {
+  if (!DB.d.categories.length) { await catDialog(); if (!DB.d.categories.length) return null; }
+  const cats = DB.d.categories, locked = p && DB.d.batches.some(b => b.productId === p.id);
+  const e = { code: inp(p ? p.code : '', { placeholder: 'Để trống = tự tạo' }), name: inp(p ? p.name : ''), categoryId: h('select', null, cats.map(c => h('option', { value: c.id, selected: (p ? p.categoryId : preCat) === c.id }, c.name))),
+    unit: h('select', { disabled: locked }, UNITS.map(u => h('option', { value: u, selected: p && p.unit === u }, u))),
+    hasExpiry: h('input', { type: 'checkbox', checked: !p || p.hasExpiry, disabled: locked }), shelf: inp(p ? p.shelfLifeDays : 30, { type: 'number', min: 1 }), refPrice: inp(p ? p.refPrice : '', { type: 'number', min: 0 }),
+    warn: inp(p && p.warnDays != null ? p.warnDays : '', { type: 'number', min: 0, placeholder: 'Trống = theo danh mục' }), minStock: inp(p ? p.minStock : 0, { type: 'number', min: 0, step: 'any' }),
+    subUnit: h('select', null, SUBS.map(u => h('option', { value: u, selected: (p && p.subUnit || '') === u }, u || '— như đơn vị tồn —'))), subPer: inp(p && p.subPerUnit ? p.subPerUnit : '', { type: 'number', min: 0, step: 'any', placeholder: '1 đv tồn = ? đv dùng' }) };
+  const body = h('div', null, h('div', { class: 'row' }, F('Tên sản phẩm *', e.name, 'grow'), F('Danh mục *', e.categoryId, 'grow')),
+    h('div', { class: 'row' }, F('Đơn vị tính *', e.unit), F('Giá nhập tham khảo (đ)', e.refPrice), F('Mã (tùy chọn)', e.code)),
+    h('div', { class: 'row' }, h('label', { style: 'display:flex;gap:8px;align-items:center;min-width:200px' }, e.hasExpiry, 'Có hạn sử dụng'), F('Số ngày hạn mặc định', e.shelf), F('Tồn tối thiểu', e.minStock)),
+    h('details', null, h('summary', null, 'Tùy chọn thêm'), h('div', { class: 'row' }, F('Ngưỡng cảnh báo hạn (ngày)', e.warn), F('Đơn vị dùng khi xuất (vd quả, g)', e.subUnit), F('1 đơn vị tồn = ? đơn vị dùng', e.subPer))), locked ? h('p', { class: 'hint' }, 'Sản phẩm đã có lô nhập: không đổi đơn vị tính và trạng thái có hạn.') : null);
+  if (!(await modal(p ? 'Sửa sản phẩm' : 'Thêm sản phẩm', body, [{ t: 'Hủy', v: false, ghost: true }, { t: 'Lưu', v: true }], { wide: true }))) return null;
+  const before = new Set(DB.d.products.map(x => x.id)); let code = e.code.value.trim(); if (!code && !p) code = autoCode(e.name.value);
+  await run(() => Prod.save({ code: code || (p && p.code), name: e.name.value, categoryId: e.categoryId.value, unit: e.unit.value, hasExpiry: e.hasExpiry.checked, shelfLifeDays: e.shelf.value, refPrice: e.refPrice.value, warnDays: e.warn.value, minStock: e.minStock.value, subUnit: e.subUnit.value, subPerUnit: e.subPer.value }, SES, p && p.id), 'Đã lưu sản phẩm');
+  return p ? DB.d.products.find(x => x.id === p.id) : (DB.d.products.find(x => !before.has(x.id)) || null);
+}
+function catalogScreen() {
+  const C = V.cat = V.cat || { sel: '' }, cats = DB.d.categories;
+  if (C.sel && !cats.find(c => c.id === C.sel)) C.sel = '';
+  if (!C.sel && cats.length) C.sel = cats[0].id;
+  const cur = cats.find(c => c.id === C.sel), cnt = c => DB.d.products.filter(p => p.categoryId === c.id).length;
+  const chips = h('div', { class: 'cats' }, cats.map(c => h('button', { class: 'chip' + (c.id === C.sel ? ' on' : ''), onclick: () => { C.sel = c.id; render(); } }, c.name, h('small', null, cnt(c) + ' sản phẩm'))), h('button', { class: 'chip add', onclick: () => catDialog() }, '+ Thêm danh mục'));
+  const prow = p => h('tr', null, h('td', null, h('b', null, p.name)), h('td', null, p.code), h('td', null, p.unit), h('td', null, p.subUnit ? '1 ' + p.unit + ' = ' + num(p.subPerUnit) + ' ' + p.subUnit : 'như đơn vị nhập'), h('td', null, p.hasExpiry ? p.shelfLifeDays + ' ngày' : 'Không hạn'), h('td', { class: 'n' }, num(p.minStock)), h('td', null, badge(p.status === 'active' ? 'b-ok' : 'b-mut', p.status === 'active' ? 'Đang dùng' : 'Ngừng')),
+    h('td', { class: 'nowrap' }, h('button', { class: 'btn sm ghost', onclick: () => prodDialog(p) }, 'Sửa'), ' ', h('button', { class: 'btn sm ghost', onclick: () => run(() => Prod.setStatus(p.id, p.status === 'active' ? 'inactive' : 'active', SES)) }, p.status === 'active' ? 'Ngừng' : 'Dùng lại')));
+  const heads = ['Tên sản phẩm', 'Mã', 'Đơn vị nhập', 'Đơn vị dùng khi xuất', 'Hạn', { t: 'Tồn tối thiểu', n: 1 }, 'Trạng thái', ''];
+  const nm = inp('', { placeholder: 'Tên sản phẩm mới' }), cd = inp('', { placeholder: 'tự tạo' }), un = h('select', null, UNITS.map(u => h('option', { value: u }, u))), sb = h('select', null, SUBS.map(u => h('option', { value: u }, u || '— như đơn vị nhập —'))), sr = inp('', { type: 'number', min: 0, step: 'any', placeholder: 'quy đổi', style: 'width:90px' }), sh = inp(cur && cur.type === 'fresh' ? 7 : 365, { type: 'number', min: 1, placeholder: 'ngày' }), mn = inp(0, { type: 'number', min: 0, step: 'any' });
+  nm.dataset.k = 'addname';
+  const syncSub = () => { const d = defSub(un.value); sb.value = d[0]; sr.value = d[1]; }; un.onchange = syncSub; syncSub();
+  const addP = async () => { const name = nm.value.trim(); if (!name) { toast('Nhập tên sản phẩm.'); nm.focus(); return; } const code = cd.value.trim() || autoCode(name); V.focusAdd = 1; await run(() => Prod.save({ code, name, categoryId: cur.id, unit: un.value, hasExpiry: sh.value !== '', shelfLifeDays: sh.value, refPrice: '', warnDays: '', minStock: mn.value, subUnit: sb.value, subPerUnit: sb.value ? sr.value : '' }, SES), 'Đã thêm "' + name + '"'); };
+  nm.onkeydown = e => { if (e.key === 'Enter') addP(); };
+  const addRow = h('tr', { class: 'addrow' }, h('td', null, nm), h('td', null, cd), h('td', null, un), h('td', { style: 'white-space:nowrap' }, sb, ' ', sr), h('td', null, sh), h('td', null, mn), h('td', null), h('td', null, h('button', { class: 'btn sm', onclick: addP }, '+ Thêm')));
+  setTimeout(() => { if (V.focusAdd) { V.focusAdd = 0; const el = $('[data-k=addname]'); if (el) el.focus(); } }, 0);
+  const orphans = DB.d.products.filter(p => !I().cat.get(p.categoryId));
+  return h('div', null, h('h1', null, 'Danh mục & Sản phẩm'), h('p', { class: 'sub' }, 'Bấm một danh mục để xem sản phẩm bên trong, rồi thêm sản phẩm mới ngay trong danh mục đó.'), chips,
+    cur ? h('div', { class: 'card mt' }, h('div', { class: 'row' }, h('h2', { style: 'margin:0' }, cur.name), h('span', { class: 'right' }, h('button', { class: 'btn ghost sm', onclick: () => catDialog(cur) }, 'Sửa danh mục'), ' ', h('button', { class: 'btn ghost sm', onclick: async () => { if (await confirmBox('Xóa danh mục \"' + cur.name + '\"?', 'Xóa', true)) run(() => Cat.remove(cur.id, SES), 'Đã xóa'); } }, 'Xóa danh mục'))),
+      table(heads, DB.d.products.filter(p => p.categoryId === cur.id).map(prow).concat([addRow]), {}), h('p', { class: 'hint' }, 'Gõ tên vào dòng xanh cuối bảng rồi bấm "+ Thêm" (hoặc Enter): sản phẩm được thêm thẳng vào danh mục "' + cur.name + '".'))
+      : h('div', { class: 'card mt', style: 'text-align:center;padding:36px 16px' }, h('p', null, 'Chưa có danh mục nào, vì ứng dụng không còn dữ liệu mẫu. Hãy tạo danh mục đầu tiên (ví dụ: Trái cây, Cà phê, Trà).'), h('button', { class: 'btn', onclick: () => catDialog() }, '+ Thêm danh mục đầu tiên')),
+    orphans.length ? h('div', { class: 'card mt' }, h('h2', { style: 'margin:0 0 8px' }, '⚠ Sản phẩm chưa có danh mục'), h('p', { class: 'hint' }, 'Bấm Sửa để chọn lại danh mục cho các sản phẩm này.'), table(heads, orphans.map(prow))) : null);
+}
+
+/* ===== Nhập hàng ===== */
+function newRcv() { return { source: 'supplier', supplierId: (DB.d.suppliers.find(s => s.status === 'active') || {}).id || '', externalName: '', externalReason: '', receivedAt: today(), invoiceNo: '', note: '', issueNote: '', lines: [{ name: '', catId: '', unit: 'kg', qty: '', unitPrice: '', mfgDate: '', expDate: '' }] }; }
+function rcvProducts(R) {
+  const sup = I().sup.get(R.supplierId);
+  return DB.d.products.filter(p => p.status === 'active' && I().cat.get(p.categoryId));
+}
+function receiveScreen() {
+  const R = V.rcv = V.rcv || newRcv(), T = V.rcvList = V.rcvList || { from: addDays(today(), -30), to: today(), sup: '', prod: '' };
+  const tab = V.rcvTab = V.rcvTab || 'new';
+  const total = h('b', null);
+  const calc = () => { let t = 0; R.lines.forEach(l => { const q = parseFloat(l.qty), p = parseFloat(l.unitPrice); if (q > 0 && p > 0) t += money(q, p); }); total.textContent = vnd(t); };
+  const sups = DB.d.suppliers.filter(s => s.status === 'active');
+  if (!sups.find(s => s.id === R.supplierId) && sups.length) R.supplierId = sups[0].id;
+  const opts = rcvProducts(R);
+  const byName = n => DB.d.products.find(x => x.status === 'active' && ci(x.name) === ci((n || '').trim()));
+  const catOf = l => { const p = byName(l.name); return I().cat.get(p ? p.categoryId : l.catId); };
+  const fr = l => { const c = catOf(l); return !!c && (c.type === 'fresh' || /trái cây|hoa quả/i.test(c.name)); };
+  const nF = R.lines.filter(fr).length, mfgHead = nF === 0 ? 'Ngày SX' : (nF === R.lines.length ? 'Ngày nhập' : 'Ngày SX / nhập');
+  const lineRow = (l, i) => {
+    const p = byName(l.name), amt = h('td', { class: 'n' }), setAmt = () => { const q = parseFloat(l.qty), pr = parseFloat(l.unitPrice); amt.textContent = q > 0 && pr > 0 ? vnd(money(q, pr)) : '—'; calc(); };
+    const exp = inp(l.expDate, { type: 'date', disabled: p && !p.hasExpiry, oninput: e => l.expDate = e.target.value });
+    const nameIn = inp(l.name, { placeholder: 'Gõ tên sản phẩm', list: 'plist', oninput: e => l.name = e.target.value, onchange: () => render() });
+    const catSel = h('select', { disabled: !!p, onchange: e => { l.catId = e.target.value; render(); } }, p ? h('option', null, (I().cat.get(p.categoryId) || { name: '—' }).name) : [h('option', { value: '' }, '— danh mục —')].concat(DB.d.categories.map(c => h('option', { value: c.id, selected: l.catId === c.id }, c.name))));
+    const unitSel = h('select', { disabled: !!p, onchange: e => l.unit = e.target.value }, (p ? [p.unit] : UNITS).map(u => h('option', { value: u, selected: (p ? p.unit : l.unit) === u }, u)));
+    setAmt();
+    return h('tr', null, h('td', { style: 'min-width:190px' }, nameIn, p ? null : (l.name.trim() ? h('div', { class: 'hint' }, 'Sản phẩm mới') : null)), h('td', { style: 'min-width:140px' }, catSel), h('td', { style: 'width:100px;min-width:90px' }, unitSel), h('td', { style: 'width:100px' }, inp(l.qty, { type: 'number', min: 0, step: 'any', oninput: e => { l.qty = e.target.value; setAmt(); } })),
+      h('td', { style: 'width:150px;min-width:120px' }, inp(l.unitPrice, { type: 'number', min: 0, step: 1, oninput: e => { l.unitPrice = e.target.value; setAmt(); } })), h('td', { style: 'width:150px' }, fr(l) ? inp(R.receivedAt, { type: 'date', disabled: true, title: 'Trái cây: tính hạn từ ngày nhập' }) : inp(l.mfgDate, { type: 'date', oninput: e => l.mfgDate = e.target.value })),
+      h('td', { style: 'width:150px' }, exp), amt,
+      h('td', null, R.lines.length > 1 ? h('button', { class: 'btn sm ghost', title: 'Xóa dòng', onclick: () => { R.lines.splice(i, 1); render(); } }, '✕') : null));
+  };
+  const form = h('div', { class: 'card' },
+    h('div', { class: 'row' },
+      F('Nguồn nhập', h('select', { onchange: e => { R.source = e.target.value; R.lines.forEach(l => l.productId = ''); render(); } }, h('option', { value: 'supplier', selected: R.source === 'supplier' }, 'Nhà cung cấp cố định'), h('option', { value: 'external', selected: R.source === 'external' }, 'Mua ngoài (đột xuất)'))),
+      R.source === 'supplier' ? h('div', { class: 'row', style: 'align-items:flex-end;flex-wrap:nowrap' }, F('Nhà cung cấp *', h('select', { onchange: e => { R.supplierId = e.target.value; R.lines.forEach(l => l.productId = ''); render(); } }, sups.map(s => h('option', { value: s.id, selected: R.supplierId === s.id }, s.name)))), h('button', { class: 'btn ghost sm', onclick: async () => { const n = DB.d.suppliers.length; await supDialog(); if (DB.d.suppliers.length > n) R.supplierId = DB.d.suppliers[DB.d.suppliers.length - 1].id; render(); } }, '+ NCC mới')) : null,
+      F('Ngày nhập *', inp(R.receivedAt, { type: 'date', max: today(), onchange: e => { R.receivedAt = e.target.value; render(); } })), F('Số hóa đơn', inp(R.invoiceNo, { oninput: e => R.invoiceNo = e.target.value }))),
+    R.source === 'external' ? h('div', null, h('div', { class: 'row' }, F('Nơi mua * (1–80 ký tự)', inp(R.externalName, { maxlength: 80, oninput: e => R.externalName = e.target.value }), 'grow'), F('Lý do mua ngoài * (≥ 5 ký tự)', inp(R.externalReason, { oninput: e => R.externalReason = e.target.value }), 'grow')),
+      h('p', { class: 'hint' }, 'Mua ngoài chọn được mọi sản phẩm đang hoạt động; lần nhập sẽ chờ Quản lý xem lại (không ảnh hưởng tồn).')) : null,
+    h('h3', null, 'Các dòng hàng'),
+    h('div', { class: 'tablewrap' }, h('table', null, h('thead', null, h('tr', null, ['Sản phẩm', 'Danh mục', 'ĐV', 'Số lượng', 'Đơn giá (đ)', mfgHead, 'HSD', { t: 'Thành tiền', n: 1 }, ''].map(x => typeof x === 'string' ? h('th', null, x) : h('th', { class: 'n' }, x.t)))), h('tbody', null, R.lines.map(lineRow)))),
+    !DB.d.categories.length ? h('p', { class: 'hint' }, 'Chưa có danh mục. Vào "Danh mục & Sản phẩm" tạo danh mục trước (ví dụ Trái cây, Cà phê).') : null,
+    h('datalist', { id: 'plist' }, opts.map(o => h('option', { value: o.name }))),
+    h('div', { class: 'row' }, h('button', { class: 'btn ghost sm', onclick: () => { R.lines.push({ name: '', catId: (R.lines[R.lines.length - 1] || {}).catId || '', unit: 'kg', qty: '', unitPrice: '', mfgDate: '', expDate: '' }); render(); } }, '+ Thêm dòng'), h('span', { class: 'right' }, 'Tổng tạm tính: ', total)),
+    h('div', { class: 'row' }, F('Ghi chú hàng lỗi (thiếu, sai, trả lại NCC)', h('textarea', { oninput: e => R.issueNote = e.target.value }, R.issueNote), 'grow'), F('Ghi chú', h('textarea', { oninput: e => R.note = e.target.value }, R.note), 'grow')),
+    h('div', { class: 'row' }, h('button', { class: 'btn', onclick: async () => {
+      if (R.source === 'supplier' && Receive.hasDuplicateInvoice(R.supplierId, R.invoiceNo) && !(await confirmBox('Số hóa đơn "' + R.invoiceNo + '" đã có ở một lần nhập khác của nhà cung cấp này. Vẫn tiếp tục?', 'Vẫn lưu'))) return;
+      for (const [n, l] of R.lines.entries()) { if (!l.name.trim()) { toast('Dòng ' + (n + 1) + ': nhập tên sản phẩm.'); return; } if (!byName(l.name) && !I().cat.get(l.catId)) { toast('Dòng ' + (n + 1) + ': chọn danh mục cho sản phẩm mới.'); return; } }
+      const mk = () => { const lines = R.lines.map(l => { let p = byName(l.name); if (!p) { const hasExp = !!l.expDate && !fr(l) || !!l.expDate; Prod.save({ code: autoCode(l.name), name: l.name.trim(), categoryId: l.catId, unit: l.unit, subUnit: defSub(l.unit)[0], subPerUnit: defSub(l.unit)[1], hasExpiry: hasExp, shelfLifeDays: hasExp ? Math.max(1, Math.round((new Date(l.expDate) - new Date(R.receivedAt)) / 864e5)) : '', refPrice: '', warnDays: '', minStock: 0 }, SES); DB.load(); p = byName(l.name); } return { productId: p.id, qty: parseFloat(l.qty), unitPrice: parseInt(l.unitPrice, 10), mfgDate: fr(l) ? null : (l.mfgDate || null), expDate: l.expDate || null }; });
+        return Receive.create({ source: R.source, supplierId: R.supplierId, externalName: R.externalName, externalReason: R.externalReason, receivedAt: R.receivedAt, invoiceNo: R.invoiceNo, note: R.note, issueNote: R.issueNote, lines }, SES); };
+      const rc = await run(mk);
+      if (rc && rc.code) { V.rcv = null; render(); toast('Đã lưu lần nhập ' + rc.code); }
+    } }, 'Lưu lần nhập'), h('button', { class: 'btn ghost', onclick: () => { V.rcv = null; render(); } }, 'Làm lại')));
+  calc();
+  /* danh sách lần nhập và lô */
+  const recs = DB.d.receipts.filter(r => r.receivedAt >= T.from && r.receivedAt <= T.to && (!T.sup || (T.sup === 'ext' ? r.sourceType === 'external' : r.supplierId === T.sup)) && (!T.prod || (I().batR.get(r.id) || []).some(b => b.productId === T.prod))).sort((a, b) => a.receivedAt < b.receivedAt ? 1 : a.createdAt < b.createdAt ? 1 : -1);
+  const list = recs.map(r => {
+    const bs = I().batR.get(r.id) || [], sup = r.supplierId ? (I().sup.get(r.supplierId)||{name:'(NCC đã mất)'}).name : 'Mua ngoài: ' + r.externalName;
+    const tot = bs.filter(b => b.status === 'active').reduce((s, b) => s + money(b.qtyIn, b.unitPrice), 0);
+    return h('details', { class: 'card', open: V.openRc === r.id, ontoggle: e => { if (e.target.open) V.openRc = r.id; } },
+      h('summary', null, r.code + ' · ' + fmtD(r.receivedAt) + ' · ' + sup, ' ', r.reviewStatus === 'pending' ? badge('b-soon', 'Chờ xem lại') : r.reviewStatus === 'reviewed' ? badge('b-ok', 'Đã xem') : null, h('span', { class: 'mut' }, ' · HĐ ' + (r.invoiceNo || '—') + ' · ' + vnd(tot))),
+      r.sourceType === 'external' ? h('p', { class: 'hint' }, 'Lý do mua ngoài: ' + r.externalReason + (r.reviewedBy ? ' · xem bởi ' + r.reviewedBy + ' ' + fmtT(r.reviewedAt) : '')) : null,
+      r.issueNote ? h('div', { class: 'alert w' }, 'Hàng lỗi: ' + r.issueNote) : null, r.note ? h('p', { class: 'hint' }, 'Ghi chú: ' + r.note) : null,
+      table(['Sản phẩm', { t: 'Nhập', n: 1 }, { t: 'Đơn giá', n: 1 }, { t: 'Thành tiền', n: 1 }, 'SX', 'HSD', { t: 'Tồn', n: 1 }, 'Trạng thái', ''], bs.map(b => { const p = I().prod.get(b.productId); return h('tr', null, h('td', null, p.name), h('td', { class: 'n' }, qtyU(b.qtyIn, p)), h('td', { class: 'n' }, vnd(b.unitPrice)), h('td', { class: 'n' }, vnd(money(b.qtyIn, b.unitPrice))), h('td', null, fmtD(b.mfgDate) || '—'), h('td', null, b.expDate ? fmtD(b.expDate) : '—'), h('td', { class: 'n' }, qtyU(stockOf(b), p)),
+        h('td', null, b.status === 'voided' ? badge('b-bad', 'Đã hủy nhập') : expBadge(b), b.priceHistory ? badge('b-info', 'Đã sửa giá') : null),
+        h('td', { class: 'nowrap' }, MGR() && b.status === 'active' ? [h('button', { class: 'btn sm ghost', onclick: () => editBatch(b) }, 'Sửa'), ' ', h('button', { class: 'btn sm ghost', onclick: () => voidBatch(b) }, 'Hủy nhập')] : b.voidReason ? h('span', { class: 'hint' }, b.voidReason) : null)); })),
+      MGR() && r.reviewStatus === 'pending' ? h('button', { class: 'btn sm mt', onclick: () => run(() => Receive.review(r.id, SES), 'Đã xác nhận đã xem') }, 'Xác nhận đã xem lần nhập mua ngoài') : null);
+  });
+  const hist = h('div', null, h('div', { class: 'row' }, F('Từ ngày', inp(T.from, { type: 'date', onchange: e => { T.from = e.target.value; render(); } })), F('Đến ngày', inp(T.to, { type: 'date', onchange: e => { T.to = e.target.value; render(); } })),
+    F('Nguồn', h('select', { onchange: e => { T.sup = e.target.value; render(); } }, h('option', { value: '' }, 'Tất cả'), DB.d.suppliers.map(s => h('option', { value: s.id, selected: T.sup === s.id }, s.name + (s.status !== 'active' ? ' (ngừng)' : ''))), h('option', { value: 'ext', selected: T.sup === 'ext' }, 'Mua ngoài'))),
+    F('Sản phẩm', h('select', { onchange: e => { T.prod = e.target.value; render(); } }, h('option', { value: '' }, 'Tất cả'), DB.d.products.map(p => h('option', { value: p.id, selected: T.prod === p.id }, p.name))))),
+    list.length ? list : h('p', { class: 'mut' }, 'Không có lần nhập nào trong bộ lọc.'));
+  return h('div', null, h('h1', null, 'Nhập hàng'), h('p', { class: 'sub' }, 'Mỗi dòng hàng nhận về là một lô có số lượng, đơn giá, HSD riêng. Đối chiếu hàng với hóa đơn trước khi nhập.'),
+    tabs([['new', 'Lần nhập mới'], ['list', 'Lần nhập và lô']], tab, k => { V.rcvTab = k; render(); }), tab === 'new' ? form : hist);
+}
+async function editBatch(b) {
+  const p = I().prod.get(b.productId), phat = Receive.hasActivity(b.id);
+  const e = { qty: inp(b.qtyIn, { type: 'number', step: 'any' }), price: inp(b.unitPrice, { type: 'number' }), exp: inp(b.expDate || '', { type: 'date', disabled: !p.hasExpiry }), reason: h('textarea', { placeholder: phat ? 'Bắt buộc (≥ 5 ký tự)' : 'Tùy chọn' }) };
+  if (await modal('Sửa lô: ' + p.name, h('div', null, phat ? h('div', { class: 'alert w' }, 'Lô đã phát sinh: sửa đơn giá sẽ tính lại tiền các bản ghi của lô và lưu lịch sử giá. Bắt buộc ghi lý do.') : null,
+    h('div', { class: 'row' }, F('Số lượng nhập', e.qty), F('Đơn giá (đ)', e.price), F('HSD', e.exp)), F('Lý do', e.reason)), [{ t: 'Hủy', v: false, ghost: true }, { t: 'Lưu', v: true }]))
+    run(() => Receive.edit(b.id, { qtyIn: e.qty.value, unitPrice: e.price.value, expDate: p.hasExpiry ? e.exp.value : null, reason: e.reason.value }, SES), 'Đã sửa lô');
+}
+async function voidBatch(b) {
+  if (Receive.hasActivity(b.id)) { await alertBox('Lô đã có xuất dùng, hủy hoặc điều chỉnh kiểm kê. Hãy hoàn tác các bản ghi đó trước, hoặc chỉ sửa đơn giá, số lượng, HSD.'); return; }
+  const r = await askReason('Hủy nhập lô', 'Lý do hủy nhập'); if (r) run(() => Receive.voidBatch(b.id, r, SES), 'Đã hủy nhập lô');
+}
+
+/* ===== Tồn kho ===== */
+function cardModal(b) { // thẻ kho của lô
+  const p = I().prod.get(b.productId), ev = [], rc = I().rec.get(b.receiptId);
+  ev.push({ t: b.createdAt, txt: 'Nhập ' + rc.code, q: b.qtyIn });
+  DB.d.usages.filter(u => u.batchId === b.id).forEach(u => ev.push({ t: u.usedAt, txt: 'Xuất dùng (' + fmtD(u.usedDate) + ') · ' + u.createdBy, q: -u.qty, v: u.status === 'voided' }));
+  DB.d.disposals.filter(u => u.batchId === b.id).forEach(u => ev.push({ t: u.disposedAt, txt: 'Hủy: ' + REASON[u.reason] + ' · ' + u.createdBy, q: -u.qty, v: u.status === 'voided' }));
+  DB.d.items.filter(i => i.batchId === b.id && i.diffQty != null && I().st.get(i.stocktakeId).status === 'closed').forEach(i => ev.push({ t: I().st.get(i.stocktakeId).closedAt, txt: 'Điều chỉnh kiểm kê ' + I().st.get(i.stocktakeId).code, q: i.diffQty }));
+  ev.sort((a, b) => a.t < b.t ? -1 : 1); let run_ = 0;
+  const rows = ev.map(x => { if (!x.v) run_ = r3(run_ + x.q); return h('tr', { style: x.v ? 'text-decoration:line-through;opacity:.6' : null }, h('td', null, fmtT(x.t)), h('td', null, x.txt + (x.v ? ' (đã hoàn tác)' : '')), h('td', { class: 'n' }, (x.q > 0 ? '+' : '') + num(x.q)), h('td', { class: 'n' }, x.v ? '' : num(run_))); });
+  modal('Thẻ kho: ' + lotName(b), table(['Thời điểm', 'Nội dung', { t: 'Số lượng', n: 1 }, { t: 'Tồn', n: 1 }], rows), null, { wide: true });
+}
+function stockScreen() {
+  const T = V.stk = V.stk || { st: '', q: '' }, ex = V.stkOpen = V.stkOpen || {};
+  const rows = [];
+  DB.d.products.filter(p => (!T.q || ci(p.code + p.name).includes(ci(T.q)))).forEach(p => {
+    const lots = (I().batP.get(p.id) || []).filter(b => b.status === 'active' && stockOf(b) > 0).sort(fefoSort);
+    const shown = lots.filter(b => !T.st || (T.st === 'low' ? false : expStatus(b) === T.st));
+    if (T.st === 'low') { if (!lowStock(p)) return; } else if (T.st && !shown.length) return; else if (!T.st && p.status !== 'active' && !lots.length) return;
+    const tot = r3(lots.reduce((s, b) => s + stockOf(b), 0)), av = availStock(p.id), open = ex[p.id];
+    rows.push(h('tr', { style: 'cursor:pointer', onclick: () => { ex[p.id] = !ex[p.id]; render(); } }, h('td', null, (open ? '▾ ' : '▸ ') + p.name, h('div', { class: 'hint' }, p.code)), h('td', { class: 'n' }, qtyU(tot, p)), h('td', { class: 'n' }, qtyU(av, p)), h('td', { class: 'n' }, p.minStock ? qtyU(p.minStock, p) : '—'), h('td', null, lowStock(p) ? badge('b-soon', 'Tồn thấp') : null, ' ', lots.some(b => expStatus(b) === 'expired') ? badge('b-bad', 'Có lô hết hạn') : lots.some(b => expStatus(b) === 'soon') ? badge('b-soon', 'Có lô sắp hết hạn') : null), h('td', null, lots.length + ' lô')));
+    if (open) shown.forEach(b => rows.push(h('tr', { class: 'sub lots' }, h('td', null, 'Lô nhập ' + fmtD(recDate(b)) + (I().rec.get(b.receiptId).sourceType === 'external' ? ' (mua ngoài)' : '')), h('td', { class: 'n' }, qtyU(stockOf(b), p)), h('td', null, b.expDate ? 'HSD ' + fmtD(b.expDate) : 'Không hạn'), h('td', { class: 'n' }, MGR() ? vnd(b.unitPrice) + '/' + p.unit : ''), h('td', null, expBadge(b)),
+      h('td', { class: 'nowrap' }, h('button', { class: 'btn sm ghost', onclick: e => { e.stopPropagation(); cardModal(b); } }, 'Thẻ kho'), ' ', h('button', { class: 'btn sm ghost', onclick: e => { e.stopPropagation(); V.disp = Object.assign(V.disp || {}, { batchId: b.id }); V.dispTab = 'new'; go('disposal'); } }, 'Hủy')))));
+  });
+  const totalVal = MGR() ? DB.d.batches.filter(b => b.status === 'active').reduce((s, b) => s + money(stockOf(b), b.unitPrice), 0) : null;
+  const csvStock = () => { const data = []; DB.d.products.forEach(p => (I().batP.get(p.id) || []).filter(b => b.status === 'active' && stockOf(b) > 0).sort(fefoSort).forEach(b => data.push([p.code, p.name, p.unit, fmtD(recDate(b)), b.expDate ? fmtD(b.expDate) : '', stockOf(b)]))); saveFile('ton-kho-' + today() + '.csv', toCsv(['Mã', 'Sản phẩm', 'Đơn vị', 'Ngày nhập', 'HSD', 'Tồn'], data)); };
+  return h('div', null, h('div', { class: 'row' }, h('h1', { style: 'margin:0' }, 'Tồn kho'), h('button', { class: 'btn sm ghost right', onclick: csvStock }, 'Xuất CSV')), h('p', { class: 'sub' }, 'Bấm vào sản phẩm để xem các lô (xếp theo HSD gần nhất trước). Tồn khả dụng chỉ tính lô còn hạn.', MGR() ? ' Giá trị tồn: ' + vnd(totalVal) : ''),
+    h('div', { class: 'row' }, F('Tìm', inp(T.q, { placeholder: 'Mã hoặc tên', onchange: e => { T.q = e.target.value; render(); } }), 'grow'),
+      F('Lọc', h('select', { onchange: e => { T.st = e.target.value; render(); } }, [['', 'Tất cả'], ['ok', 'Lô còn hạn'], ['soon', 'Lô sắp hết hạn'], ['expired', 'Lô đã hết hạn'], ['low', 'Tồn thấp']].map(([v, t]) => h('option', { value: v, selected: T.st === v }, t))))),
+    table(['Sản phẩm', { t: 'Tồn', n: 1 }, { t: 'Tồn khả dụng', n: 1 }, { t: 'Tối thiểu', n: 1 }, 'Cảnh báo', ''], rows, { empty: 'Không có tồn kho phù hợp.' }));
+}
+
+/* ===== Xuất dùng ===== */
+function usageScreen() {
+  if (DB.d.products.some(x => !x.subUnit && defSub(x.unit)[0])) { const ps = clone(DB.d.products); ps.forEach(x => { const d = defSub(x.unit); if (!x.subUnit && d[0]) { x.subUnit = d[0]; x.subPerUnit = d[1]; } }); DB.commit({ products: ps }); }
+  const U = V.use = V.use || { productId: '', qty: '', unitSel: 'stock', usedDate: today(), manual: false, allocs: null, note: '' };
+  const tab = V.useTab = V.useTab || 'new', p = I().prod.get(U.productId), D = U.usedDate || today();
+  const prods = DB.d.products.filter(x => x.status === 'active' && availStock(x.id, today()) > 0).sort((a, b) => a.name < b.name ? -1 : 1);
+  let qtyStock = null, inputUnit = null;
+  if (p && parseFloat(U.qty) > 0) { inputUnit = U.unitSel === 'sub' && p.subUnit ? p.subUnit : p.unit; qtyStock = U.unitSel === 'sub' && p.subUnit ? Usage.toStockQty(p, parseFloat(U.qty), p.subUnit) : parseFloat(U.qty); }
+  let alloc = null, msg = null;
+  if (p && qtyStock) {
+    try { checkQty(qtyStock, p); if (U.unitSel === 'sub' && p.subUnit && !['g', 'ml'].includes(p.subUnit) && !Number.isInteger(parseFloat(U.qty))) fail('Số lượng ' + p.subUnit + ' phải là số nguyên.'); const pv = Usage.preview(p.id, qtyStock, D); if (pv.shortage) msg = 'Số lượng vượt tồn khả dụng tại ngày dùng ' + fmtD(D) + ': còn ' + qtyU(r3(qtyStock - pv.shortage), p) + '.'; else alloc = pv; } catch (e) { msg = e.message; }
+  }
+  if (!U.manual || !alloc) U.allocs = alloc ? alloc.allocs.map(a => ({ batchId: a.batchId, qty: a.qty })) : null;
+  const allocTable = () => {
+    if (!alloc) return null;
+    const lots = alloc.lots, mine = new Map((U.allocs || []).map(a => [a.batchId, a.qty]));
+    const sumEl = h('b'), chk = () => { const s = r3((U.allocs || []).reduce((t, a) => t + (a.qty || 0), 0)); sumEl.textContent = num(s) + ' / ' + num(qtyStock) + ' ' + p.unit; sumEl.style.color = s === r3(qtyStock) ? '' : 'var(--bad)'; };
+    const rows = lots.map((b, i) => { const cur = mine.get(b.id) || 0; return h('tr', null, h('td', null, i === 0 ? '① ' : '', b.expDate ? 'HSD ' + fmtD(b.expDate) : 'Không hạn', ' · nhập ' + fmtD(recDate(b))), h('td', { class: 'n' }, qtyU(stockOf(b), p)),
+      h('td', { style: 'width:150px' }, U.manual ? inp(cur || '', { type: 'number', min: 0, step: 'any', oninput: e => { const v = parseFloat(e.target.value) || 0; U.allocs = (U.allocs || []).filter(a => a.batchId !== b.id); if (v > 0) U.allocs.push({ batchId: b.id, qty: r3(v) }); chk(); } }) : h('span', null, cur ? num(cur) + ' ' + p.unit : '—')), MGR() ? h('td', { class: 'n' }, cur ? vnd(money(cur, b.unitPrice)) : '') : null); });
+    setTimeout(chk, 0);
+    return h('div', null, h('div', { class: 'tablewrap' }, h('table', null, h('thead', null, h('tr', null, h('th', null, 'Lô (gần hạn trước)'), h('th', { class: 'n' }, 'Tồn'), h('th', null, 'Xuất'), MGR() ? h('th', { class: 'n' }, 'Tiền') : null)), h('tbody', null, rows))),
+      h('div', { class: 'row' }, h('label', { style: 'display:flex;gap:8px;align-items:center' }, h('input', { type: 'checkbox', checked: U.manual, onchange: e => { U.manual = e.target.checked; if (!U.manual) U.allocs = null; render(); } }), 'Chọn lô khác bằng tay'), h('span', { class: 'right' }, 'Tổng xuất: ', sumEl)),
+      U.manual ? h('p', { class: 'hint' }, 'Nếu bỏ qua lô có HSD gần hơn, hệ thống vẫn lưu nhưng đánh dấu là đã bỏ qua lô gần hạn.') : null);
+  };
+  const lc = p ? latestCountDate(p.id) : null;
+  let subSetup = null;
+  if (p && !p.subUnit && ['hộp', 'thùng', 'túi', 'chai', 'lon'].includes(p.unit)) {
+    const ss = h('select', null, SUBS.filter(Boolean).map(u => h('option', { value: u }, u))), sr = inp('', { type: 'number', min: 0, step: 'any', placeholder: 'số lượng', style: 'width:110px' });
+    subSetup = h('div', { class: 'alert i', style: 'margin-top:8px' }, h('div', null, '\"' + p.name + '\" đang tính theo ' + p.unit + '. Muốn xuất theo đơn vị nhỏ hơn? Chọn đơn vị dùng và cho biết 1 ' + p.unit + ' có bao nhiêu:'), h('div', { class: 'row', style: 'margin-top:6px;align-items:center' }, ss, '1 ' + p.unit + ' =', sr, h('span', null, 'đơn vị dùng'), h('button', { class: 'btn sm', onclick: async () => { if (!(parseFloat(sr.value) > 0)) { toast('Nhập số lượng quy đổi (ví dụ 30).'); return; } U.unitSel = 'sub'; await run(() => Prod.save({ code: p.code, name: p.name, categoryId: p.categoryId, unit: p.unit, hasExpiry: p.hasExpiry, shelfLifeDays: p.shelfLifeDays, refPrice: p.refPrice, warnDays: p.warnDays, minStock: p.minStock, subUnit: ss.value, subPerUnit: sr.value }, SES, p.id), 'Đã lưu đơn vị dùng'); } }, 'Lưu')));
+  }
+  const form = h('div', { class: 'card' },
+    h('div', { class: 'row' }, F('Sản phẩm *', h('div', null, inp(U.text != null ? U.text : (p ? p.name : ''), { placeholder: 'Gõ tên sản phẩm để tìm…', list: 'ulist', onchange: e => { const t = e.target.value.trim(); U.text = t; const m = prods.find(x => ci(x.name) === ci(t)); U.productId = m ? m.id : ''; U.unitSel = m && m.subUnit ? 'sub' : 'stock'; U.manual = false; render(); } }), h('datalist', { id: 'ulist' }, prods.map(x => h('option', { value: x.name }, 'còn ' + qtyU(availStock(x.id), x)))), !p && U.text ? h('div', { class: 'hint', style: 'color:var(--bad)' }, 'Không có sản phẩm \"' + U.text + '\" còn hàng để xuất.') : (p ? h('div', { class: 'hint' }, 'Còn ' + qtyU(availStock(p.id), p)) : null), subSetup), 'grow'),
+      F('Số lượng dùng *' + (p ? ' (' + (U.unitSel === 'sub' && p.subUnit ? p.subUnit : p.unit) + ')' : ''), inp(U.qty, { type: 'number', min: 0, step: 'any', onchange: e => { U.qty = e.target.value; render(); } })),
+      p && p.subUnit ? F('Đơn vị', h('select', { onchange: e => { U.unitSel = e.target.value; render(); } }, h('option', { value: 'stock', selected: U.unitSel === 'stock' }, p.unit), h('option', { value: 'sub', selected: U.unitSel === 'sub' }, p.subUnit + ' (1 ' + p.unit + ' = ' + num(p.subPerUnit) + ' ' + p.subUnit + ')'))) : null,
+      F('Ngày dùng', inp(D, { type: 'date', max: today(), onchange: e => { U.usedDate = e.target.value || today(); render(); } }))),
+    D !== today() ? h('div', { class: 'alert i' }, 'Ghi bù cho ngày ' + fmtD(D) + (MGR() ? '.' : ' (Nhân viên được lùi tối đa ' + S().backdateMaxDays + ' ngày).') + (lc ? ' Không được trước ngày kiểm kê ' + fmtD(lc) + '.' : '')) : null,
+    p && U.unitSel === 'sub' && qtyStock ? h('p', { class: 'hint' }, '= ' + qtyU(qtyStock, p) + ' theo đơn vị tồn') : null,
+    msg ? h('div', { class: 'alert d' }, msg) : null, allocTable(),
+    h('div', { class: 'row' }, F('Ghi chú', inp(U.note, { oninput: e => U.note = e.target.value }), 'grow')),
+    h('div', { class: 'row' }, h('button', { class: 'btn', disabled: !alloc, onclick: async () => {
+      const f = { productId: p.id, qty: qtyStock, inputQty: parseFloat(U.qty), inputUnit, usedDate: D, allocs: U.allocs, note: U.note };
+      const r = await run(() => Usage.save(f, SES));
+      if (r) { if (r.skipped) await alertBox('Đã lưu. Lưu ý: bạn đã bỏ qua lô có HSD gần hơn.'); V.use = { productId: '', qty: '', unitSel: 'stock', usedDate: today(), manual: false, allocs: null, note: '' }; render(); toast('Đã ghi xuất dùng'); }
+    } }, 'Lưu xuất dùng')));
+  /* lịch sử */
+  const T = V.useH = V.useH || { from: addDays(today(), -7), to: today(), prod: '' };
+  const recs = DB.d.usages.filter(u => u.usedDate >= T.from && u.usedDate <= T.to && (!T.prod || u.productId === T.prod)).sort((a, b) => a.usedAt < b.usedAt ? 1 : -1);
+  const act = recs.filter(u => u.status === 'active');
+  const hist = h('div', null, h('div', { class: 'row' }, F('Từ ngày', inp(T.from, { type: 'date', onchange: e => { T.from = e.target.value; render(); } })), F('Đến ngày', inp(T.to, { type: 'date', onchange: e => { T.to = e.target.value; render(); } })),
+    F('Sản phẩm', h('select', { onchange: e => { T.prod = e.target.value; render(); } }, h('option', { value: '' }, 'Tất cả'), DB.d.products.map(x => h('option', { value: x.id, selected: T.prod === x.id }, x.name))))),
+    h('p', { class: 'hint' }, 'Tổng: ' + act.length + ' bản ghi' + (MGR() ? ' · ' + vnd(act.reduce((s, u) => s + u.amount, 0)) : '')),
+    table(['Ngày dùng', 'Ghi lúc', 'Sản phẩm / lô', { t: 'Số lượng', n: 1 }, MGR() ? { t: 'Tiền', n: 1 } : '', 'Người ghi', 'Trạng thái', ''], recs.map(u => { const pp = I().prod.get(u.productId), b = I().bat.get(u.batchId), why = u.status === 'active' ? canVoid(u, 'usage', SES) : 'x';
+      return h('tr', { style: u.status === 'voided' ? 'opacity:.6;text-decoration:line-through' : null }, h('td', null, fmtD(u.usedDate)), h('td', null, fmtT(u.usedAt)), h('td', null, pp.name, h('div', { class: 'hint' }, b.expDate ? 'lô HSD ' + fmtD(b.expDate) : 'lô không hạn', u.note ? ' · ' + u.note : '')), h('td', { class: 'n' }, qtyU(u.qty, pp), u.inputUnit && u.inputUnit !== pp.unit ? h('div', { class: 'hint' }, num(u.inputQty) + ' ' + u.inputUnit) : null), MGR() ? h('td', { class: 'n' }, vnd(u.amount)) : null, h('td', null, u.createdBy),
+        h('td', null, u.status === 'voided' ? badge('b-mut', 'Đã hoàn tác') : u.skippedOlderLot ? badge('b-soon', 'Bỏ qua lô gần hạn') : badge('b-ok', 'Hiệu lực')), h('td', null, u.status === 'voided' ? h('span', { class: 'hint', title: u.voidReason }, u.voidReason) : !why ? h('button', { class: 'btn sm ghost', onclick: async () => { const r = await askReason('Hoàn tác xuất dùng', 'Lý do hoàn tác'); if (r) run(() => voidRecord('usage', u.id, r, SES), 'Đã hoàn tác'); } }, 'Hoàn tác') : null)); }), { empty: 'Không có bản ghi xuất dùng.' }));
+  return h('div', null, h('h1', null, 'Xuất dùng'), h('p', { class: 'sub' }, 'Ghi hàng đã lấy ra dùng theo ngày hoặc theo ca (không cần từng ly). Hàng được trừ từ lô gần hết hạn trước và trừ tồn ngay.'),
+    tabs([['new', 'Ghi xuất dùng'], ['hist', 'Lịch sử']], tab, k => { V.useTab = k; render(); }), tab === 'new' ? form : hist);
+}
+
+/* ===== Tiêu hủy ===== */
+function disposalScreen() {
+  const tab = V.dispTab = V.dispTab || (Disp.todayList().length ? 'today' : 'new');
+  const items = [['today', 'Cần hủy hôm nay'], ['new', 'Hủy hàng'], ['hist', 'Lịch sử hủy']]; if (MGR()) items.push(['review', 'Chờ xem lại'], ['report', 'Báo cáo hủy']);
+  const body = { today: dispToday, new: dispForm, hist: dispHist, review: dispReview, report: dispReport }[tab]();
+  return h('div', null, h('h1', null, 'Tiêu hủy hàng'), h('p', { class: 'sub' }, 'Hủy ghi ngay, tồn lô giảm ngay. Hủy do dư thừa hoặc hư hỏng sẽ chờ Quản lý xem lại. Hủy nhầm thì hoàn tác (trong lịch sử).'), tabs(items, tab, k => { V.dispTab = k; render(); }), body);
+}
+function dispToday() {
+  const list = Disp.todayList();
+  return h('div', null, h('p', { class: 'hint' }, 'Gồm mọi lô đã hết hạn và mọi lô trái cây còn tồn. Trái cây còn hạn không bắt buộc hủy: chỉ hủy phần dư thừa hoặc hư, phần còn lại giữ sang hôm sau.'),
+    table(['Sản phẩm / lô', { t: 'Tồn', n: 1 }, 'HSD', 'Lý do gợi ý', ''], list.map(x => h('tr', null, h('td', null, x.product.name, h('div', { class: 'hint' }, 'nhập ' + fmtD(recDate(x.batch)))), h('td', { class: 'n' }, qtyU(x.qty, x.product)), h('td', null, x.batch.expDate ? fmtD(x.batch.expDate) : '—', ' ', expBadge(x.batch)), h('td', null, x.why === 'expired' ? badge('b-bad', 'Hết hạn') : badge('b-info', 'Dư thừa / hư (nếu có)')),
+      h('td', null, h('button', { class: 'btn sm', onclick: () => { V.disp = { batchId: x.batch.id, qty: x.why === 'expired' ? x.qty : '', reason: x.why === 'expired' ? 'expired' : 'surplus', note: '' }; V.dispTab = 'new'; render(); } }, 'Hủy lô này')))), { empty: 'Hôm nay không có lô nào cần hủy. 🎉' }));
+}
+function dispForm() {
+  const D = V.disp = V.disp || { batchId: '', qty: '', reason: '', note: '' };
+  const lots = DB.d.batches.filter(b => b.status === 'active' && stockOf(b) > 0).sort((a, b) => I().prod.get(a.productId).name < I().prod.get(b.productId).name ? -1 : fefoSort(a, b));
+  const lotLabel = l => { const pp = I().prod.get(l.productId); return pp.name + ' · ' + (l.expDate ? 'HSD ' + fmtD(l.expDate) : 'không hạn') + ' · tồn ' + qtyU(stockOf(l), pp); };
+  const b = I().bat.get(D.batchId), p = b && I().prod.get(b.productId), reasons = p ? Disp.reasonsFor(p) : [];
+  if (p && !reasons.includes(D.reason)) D.reason = '';
+  const q = parseFloat(D.qty), cost = b && q > 0 ? money(q, b.unitPrice) : null;
+  return h('div', { class: 'card' }, h('div', { class: 'row' },
+    F('Sản phẩm / lô cần hủy *', h('div', null, inp(D.text != null ? D.text : (b && p ? lotLabel(b) : ''), { placeholder: 'Gõ tên sản phẩm để tìm lô…', list: 'dlist', onchange: e => { const t = e.target.value.trim(); D.text = t; let m = lots.find(l => ci(lotLabel(l)) === ci(t)); if (!m) { const byP = lots.filter(l => ci(I().prod.get(l.productId).name) === ci(t)); if (byP.length === 1) m = byP[0]; } D.batchId = m ? m.id : ''; D.reason = ''; if (m) D.text = lotLabel(m); render(); } }), h('datalist', { id: 'dlist' }, lots.map(l => h('option', { value: lotLabel(l) }))), !b && D.text ? h('div', { class: 'hint', style: 'color:var(--bad)' }, 'Chưa chọn được lô. Gõ tên rồi chọn một dòng gợi ý (cùng tên có nhiều lô).') : null), 'grow'),
+    F('Số lượng hủy *' + (p ? ' (' + p.unit + ')' : ''), inp(D.qty, { type: 'number', min: 0, step: 'any', onchange: e => { D.qty = e.target.value; render(); } })),
+    F('Lý do *', h('select', { disabled: !p, onchange: e => { D.reason = e.target.value; render(); } }, h('option', { value: '' }, '— chọn —'), reasons.map(r => h('option', { value: r, selected: D.reason === r }, REASON[r]))))),
+    p && !Disp.reasonsFor(p).includes('surplus') ? h('p', { class: 'hint' }, 'Hàng lâu dài chỉ hủy do hết hạn hoặc hư hỏng.') : null,
+    F('Ghi chú' + (D.reason === 'damaged' ? ' * (bắt buộc với hư hỏng)' : ''), inp(D.note, { oninput: e => D.note = e.target.value })),
+    cost != null && MGR() ? h('p', null, 'Chi phí hủy: ', h('b', null, vnd(cost)), ' (số lượng × đơn giá nhập của lô)') : null,
+    h('div', { class: 'row' }, h('button', { class: 'btn danger', onclick: async () => {
+      const f = { batchId: D.batchId, qty: q, reason: D.reason, note: D.note };
+      try { if (!b) fail('Chọn lô cần hủy.'); checkQty(q, p); } catch (e) { return alertBox(e.message); }
+      if (!(await confirmBox('Hủy ' + qtyU(q, p) + ' ' + p.name + ' (lô ' + (b.expDate ? 'HSD ' + fmtD(b.expDate) : 'không hạn') + ') vì "' + (REASON[D.reason] || '?') + '"?' + (MGR() && cost != null ? '\nChi phí hủy: ' + vnd(cost) : '') + '\nTồn của lô giảm ngay khi lưu.', 'Xác nhận hủy', true))) return;
+      const r = await run(() => Disp.save(f, SES)); if (r) { V.disp = null; render(); toast('Đã ghi tiêu hủy'); }
+    } }, 'Hủy hàng')));
+}
+function dispHist() {
+  const T = V.dispH = V.dispH || { from: addDays(today(), -7), to: today(), prod: '', reason: '' };
+  const recs = DB.d.disposals.filter(d => dateOf(d.disposedAt) >= T.from && dateOf(d.disposedAt) <= T.to && (!T.prod || d.productId === T.prod) && (!T.reason || d.reason === T.reason)).sort((a, b) => a.disposedAt < b.disposedAt ? 1 : -1);
+  return h('div', null, h('div', { class: 'row' }, F('Từ ngày', inp(T.from, { type: 'date', onchange: e => { T.from = e.target.value; render(); } })), F('Đến ngày', inp(T.to, { type: 'date', onchange: e => { T.to = e.target.value; render(); } })),
+    F('Sản phẩm', h('select', { onchange: e => { T.prod = e.target.value; render(); } }, h('option', { value: '' }, 'Tất cả'), DB.d.products.map(x => h('option', { value: x.id, selected: T.prod === x.id }, x.name)))),
+    F('Lý do', h('select', { onchange: e => { T.reason = e.target.value; render(); } }, h('option', { value: '' }, 'Tất cả'), Object.entries(REASON).map(([k, v]) => h('option', { value: k, selected: T.reason === k }, v))))),
+    table(['Thời điểm', 'Sản phẩm / lô', { t: 'Số lượng', n: 1 }, MGR() ? { t: 'Chi phí', n: 1 } : '', 'Lý do', 'Người ghi', 'Trạng thái', ''], recs.map(d => { const p = I().prod.get(d.productId), b = I().bat.get(d.batchId), why = d.status === 'active' ? canVoid(d, 'disposal', SES) : 'x';
+      return h('tr', { style: d.status === 'voided' ? 'opacity:.6;text-decoration:line-through' : null }, h('td', null, fmtT(d.disposedAt)), h('td', null, p.name, h('div', { class: 'hint' }, (b.expDate ? 'lô HSD ' + fmtD(b.expDate) : 'lô không hạn') + (d.note ? ' · ' + d.note : ''))), h('td', { class: 'n' }, qtyU(d.qty, p)), MGR() ? h('td', { class: 'n' }, vnd(d.amount)) : null, h('td', null, REASON[d.reason]), h('td', null, d.createdBy),
+        h('td', null, d.status === 'voided' ? badge('b-mut', 'Đã hoàn tác') : d.reviewStatus === 'pending' ? badge('b-soon', 'Chờ xem lại') : d.reviewStatus === 'reviewed' ? badge('b-ok', 'Đã xem') : badge('b-ok', 'Hiệu lực')),
+        h('td', null, d.status === 'voided' ? h('span', { class: 'hint' }, d.voidReason) : !why ? h('button', { class: 'btn sm ghost', onclick: async () => { const r = await askReason('Hoàn tác bản ghi hủy', 'Lý do hoàn tác'); if (r) run(() => voidRecord('disposal', d.id, r, SES), 'Đã hoàn tác'); } }, 'Hoàn tác') : null)); }), { empty: 'Không có bản ghi hủy.' }));
+}
+function dispReview() {
+  const pd = DB.d.disposals.filter(d => d.status === 'active' && d.reviewStatus === 'pending').sort((a, b) => a.disposedAt < b.disposedAt ? 1 : -1), pr = DB.d.receipts.filter(r => r.reviewStatus === 'pending');
+  const sel = V.revSel = V.revSel || new Set();
+  return h('div', null, h('h3', null, 'Khoản hủy chờ xem lại (' + pd.length + ')'), h('p', { class: 'hint' }, 'Xác nhận đã xem không đổi tồn; chỉ đánh dấu Quản lý đã nhìn vào khoản hủy.'),
+    table(['', 'Thời điểm', 'Sản phẩm', { t: 'Số lượng', n: 1 }, { t: 'Chi phí', n: 1 }, 'Lý do', 'Người ghi'], pd.map(d => { const p = I().prod.get(d.productId); return h('tr', null, h('td', null, h('input', { type: 'checkbox', checked: sel.has(d.id), onchange: e => e.target.checked ? sel.add(d.id) : sel.delete(d.id) })), h('td', null, fmtT(d.disposedAt)), h('td', null, p.name), h('td', { class: 'n' }, qtyU(d.qty, p)), h('td', { class: 'n' }, vnd(d.amount)), h('td', null, REASON[d.reason] + (d.note ? ' – ' + d.note : '')), h('td', null, d.createdBy)); }), { empty: 'Không có khoản hủy nào chờ xem lại.' }),
+    pd.length ? h('div', { class: 'row' }, h('button', { class: 'btn sm', onclick: () => run(() => { const n = Disp.review([...sel], SES); sel.clear(); return n; }, 'Đã xác nhận') }, 'Xác nhận đã xem các khoản chọn'), h('button', { class: 'btn sm ghost', onclick: () => { pd.forEach(d => sel.add(d.id)); render(); } }, 'Chọn tất cả')) : null,
+    h('h3', { class: 'mt' }, 'Lần nhập mua ngoài chờ xem lại (' + pr.length + ')'),
+    table(['Mã', 'Ngày', 'Nơi mua', 'Lý do', 'Người ghi', ''], pr.map(r => h('tr', null, h('td', null, r.code), h('td', null, fmtD(r.receivedAt)), h('td', null, r.externalName), h('td', null, r.externalReason), h('td', null, r.createdBy), h('td', null, h('button', { class: 'btn sm', onclick: () => run(() => Receive.review(r.id, SES), 'Đã xác nhận') }, 'Đã xem')))), { empty: 'Không có lần nhập mua ngoài nào chờ xem lại.' }));
+}
+function dispReport() {
+  const T = V.dispR = V.dispR || { from: monthStart(), to: today(), by: 'day' };
+  const ds = DB.d.disposals.filter(d => d.status === 'active' && dateOf(d.disposedAt) >= T.from && dateOf(d.disposedAt) <= T.to), m = new Map();
+  ds.forEach(d => { const p = I().prod.get(d.productId); const k = T.by === 'day' ? dateOf(d.disposedAt) : T.by === 'product' ? p.name : T.by === 'reason' ? REASON[d.reason] : (I().cat.get(p.categoryId)||{}).type === 'fresh' ? 'Hàng tươi' : 'Hàng lâu dài'; const r = m.get(k) || { k, n: 0, amt: 0 }; r.n++; r.amt += d.amount; m.set(k, r); });
+  const rows = [...m.values()].sort((a, b) => a.k < b.k ? -1 : 1);
+  return h('div', null, h('div', { class: 'row' }, F('Từ ngày', inp(T.from, { type: 'date', onchange: e => { T.from = e.target.value; render(); } })), F('Đến ngày', inp(T.to, { type: 'date', onchange: e => { T.to = e.target.value; render(); } })),
+    F('Nhóm theo', h('select', { onchange: e => { T.by = e.target.value; render(); } }, [['day', 'Ngày'], ['product', 'Sản phẩm'], ['reason', 'Lý do'], ['type', 'Loại hàng']].map(([v, t]) => h('option', { value: v, selected: T.by === v }, t))))),
+    table(['Nhóm', { t: 'Số bản ghi', n: 1 }, { t: 'Chi phí hủy', n: 1 }], rows.map(r => h('tr', null, h('td', null, T.by === 'day' ? fmtD(r.k) : r.k), h('td', { class: 'n' }, r.n), h('td', { class: 'n' }, vnd(r.amt)))).concat(rows.length ? [h('tr', null, h('td', null, h('b', null, 'Tổng')), h('td', { class: 'n' }, rows.reduce((s, r) => s + r.n, 0)), h('td', { class: 'n' }, h('b', null, vnd(rows.reduce((s, r) => s + r.amt, 0)))))] : []), { empty: 'Không có khoản hủy trong kỳ.' }));
+}
+
+/* ===== Kiểm kê ===== */
+function stocktakeScreen() {
+  const open = Stk.open(), tab = V.stkTab = V.stkTab || (open ? 'count' : 'hist');
+  const items = [['count', 'Đếm'], ...(MGR() ? [['diff', 'Chênh lệch & chốt']] : []), ['hist', 'Lịch sử']];
+  let body;
+  if (tab === 'hist' || (!open && tab !== 'hist')) body = stkHist(open);
+  else body = tab === 'diff' && MGR() ? stkDiff(open) : stkCount(open);
+  return h('div', null, h('h1', null, 'Kiểm kê'), h('p', { class: 'sub' }, 'Kiểm kê không khóa lô: xuất dùng, hủy, nhập hàng vẫn diễn ra. Mỗi dòng đếm có mốc đếm; tồn máy được tính tại đúng mốc đó. Người đếm không thấy số máy.'),
+    open ? h('div', { class: 'alert i' }, '📝 Đang mở đợt ' + open.code + ' (' + SCOPE[open.scope] + ') từ ' + fmtT(open.createdAt)) : null, tabs(items, open || tab === 'hist' ? tab : 'hist', k => { V.stkTab = k; render(); }), body);
+}
+function stkCount(open) {
+  if (!open) return h('p', { class: 'mut' }, 'Chưa có đợt kiểm kê đang mở.');
+  const C = V.cnt = V.cnt || { mode: {}, v: {} }, its = Stk.itemsOf(open.id), byP = new Map();
+  its.forEach(i => { if (!byP.has(i.productId)) byP.set(i.productId, []); byP.get(i.productId).push(i); });
+  const cards = [...byP.entries()].filter(([pid]) => !C.q || ci(I().prod.get(pid).name).includes(ci(C.q))).map(([pid, rows]) => {
+    const p = I().prod.get(pid); rows.sort((a, b) => fefoSort(I().bat.get(a.batchId), I().bat.get(b.batchId)));
+    const counted = rows.every(r => r.qtyCounted != null), multi = rows.length > 1;
+    const mode = C.mode[pid] || (rows[0].countMode === 'product' && multi ? 'product' : multi ? 'product' : 'batch');
+    const sum = r3(rows.reduce((s, r) => s + (r.qtyCounted || 0), 0));
+    return h('div', { class: 'card' }, h('div', { class: 'row', style: 'margin:0' }, h('b', null, p.name), h('span', { class: 'hint' }, p.code + ' · đơn vị ' + p.unit), counted ? badge('b-ok', 'Đã đếm: ' + qtyU(sum, p)) : badge('b-soon', 'Chưa đếm'),
+      multi ? h('label', { class: 'right', style: 'display:flex;gap:6px;align-items:center;font-size:13px' }, h('input', { type: 'checkbox', checked: mode === 'product', onchange: e => { C.mode[pid] = e.target.checked ? 'product' : 'batch'; render(); } }), 'Đếm gộp (các lô nằm lẫn nhau)') : null),
+      mode === 'product' && multi ? h('div', { class: 'row' }, F('Tổng số đếm được (' + p.unit + ')', inp(C.v['p' + pid] != null ? C.v['p' + pid] : '', { type: 'number', min: 0, step: 'any', oninput: e => C.v['p' + pid] = e.target.value })), h('span', { class: 'hint' }, 'Gồm ' + rows.length + ' lô: ' + rows.map(r => { const b = I().bat.get(r.batchId); return b.expDate ? 'HSD ' + fmtD(b.expDate) : 'không hạn'; }).join(', ') + '. Hàng được trừ từ lô gần hết hạn trước.'))
+        : rows.map(r => { const b = I().bat.get(r.batchId); return h('div', { class: 'row', style: 'margin:4px 0' }, h('span', { style: 'min-width:240px' }, (b.expDate ? 'Lô HSD ' + fmtD(b.expDate) : 'Lô không hạn') + ' · nhập ' + fmtD(recDate(b))), F('Số đếm (' + p.unit + ')', inp(C.v['i' + r.id] != null ? C.v['i' + r.id] : (r.qtyCounted != null ? r.qtyCounted : ''), { type: 'number', min: 0, step: 'any', oninput: e => C.v['i' + r.id] = e.target.value })), r.countedBy ? h('span', { class: 'hint' }, 'đếm bởi ' + r.countedBy + ' ' + fmtT(r.countedAt)) : null); }));
+  });
+  const search = h('div', { class: 'row' }, F('Tìm sản phẩm', inp(C.q || '', { placeholder: 'Gõ tên sản phẩm để tìm…', oninput: e => { C.q = e.target.value; clearTimeout(C.t); C.t = setTimeout(() => { render(); const el = $('[data-k=stkq]'); if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); } }, 300); } }), 'grow'));
+  search.querySelector('input').dataset.k = 'stkq';
+  return h('div', null, search, h('p', { class: 'hint' }, 'Nhập số đếm thực tế rồi bấm Lưu số đếm. Có thể đếm và lưu nhiều lần; sửa số đếm thì mốc đếm được ghi lại.'), cards,
+    h('button', { class: 'btn', onclick: () => run(() => {
+      const entries = [];
+      byP.forEach((rows, pid) => { const p = I().prod.get(pid), multi = rows.length > 1, mode = C.mode[pid] || (multi ? 'product' : 'batch');
+        if (mode === 'product' && multi) { const v = C.v['p' + pid]; if (v !== undefined && v !== '') entries.push({ productId: pid, total: parseFloat(v) }); }
+        else rows.forEach(r => { const v = C.v['i' + r.id]; if (v !== undefined && v !== '') entries.push({ itemId: r.id, qty: parseFloat(v) }); }); });
+      if (!entries.length) fail('Chưa nhập số đếm nào.');
+      Stk.count(open.id, entries, SES); V.cnt = { mode: C.mode, v: {} };
+    }, 'Đã lưu số đếm') }, 'Lưu số đếm'));
+}
+function stkDiff(open) {
+  if (!open) return h('p', { class: 'mut' }, 'Chưa có đợt kiểm kê đang mở.');
+  const rows = Stk.diffs(open.id), sel = V.recSel = V.recSel || new Set(), pr = Stk.problems(open.id);
+  let loss = 0, gain = 0; rows.forEach(r => { if (r.calc) { if (r.calc.diffAmount < 0) loss += -r.calc.diffAmount; else gain += r.calc.diffAmount; } });
+  return h('div', null, pr.length ? h('div', { class: 'alert w' }, h('div', null, h('b', null, 'Chưa thể chốt:'), pr.map(x => h('div', null, '• ' + x)))) : h('div', { class: 'alert o' }, '✓ Đủ điều kiện chốt.'),
+    table(['', 'Sản phẩm / lô', { t: 'Đếm', n: 1 }, { t: 'Tồn máy tại mốc đếm', n: 1 }, { t: 'Chênh lệch', n: 1 }, { t: 'Tiền', n: 1 }, 'Mốc đếm', 'Ghi chú lý do'], rows.map(r => { const b = I().bat.get(r.batchId), p = I().prod.get(r.productId), c = r.calc;
+      return h('tr', null, h('td', null, h('input', { type: 'checkbox', checked: sel.has(r.id), onchange: e => e.target.checked ? sel.add(r.id) : sel.delete(r.id) })), h('td', null, p.name, h('div', { class: 'hint' }, b.expDate ? 'lô HSD ' + fmtD(b.expDate) : 'lô không hạn')), h('td', { class: 'n' }, r.qtyCounted != null ? qtyU(r.qtyCounted, p) : '—'), h('td', { class: 'n' }, c ? qtyU(c.qtySystem, p) : '—'),
+        h('td', { class: 'n', style: c && c.diffQty < 0 ? 'color:var(--bad)' : c && c.diffQty > 0 ? 'color:var(--ok)' : null }, c ? (c.diffQty > 0 ? '+' : '') + num(c.diffQty) : '—'), h('td', { class: 'n' }, c ? vnd(c.diffAmount) : '—'), h('td', null, r.countedAt ? fmtT(r.countedAt) : '—', r.countedBy ? h('div', { class: 'hint' }, r.countedBy) : null),
+        h('td', { style: 'min-width:200px' }, c && c.diffQty !== 0 ? inp(r.note || '', { placeholder: 'Bắt buộc khi lệch', onchange: e => run(() => Stk.setNote(r.id, e.target.value, SES)) }) : null)); })),
+    h('p', null, 'Tổng hao hụt: ', h('b', { style: 'color:var(--bad)' }, vnd(loss)), ' · Tổng thừa: ', h('b', { style: 'color:var(--ok)' }, vnd(gain))),
+    h('div', { class: 'row' }, h('button', { class: 'btn', disabled: pr.length > 0, onclick: async () => { if (await confirmBox('Chốt đợt ' + open.code + '?\nMỗi dòng lệch trở thành điều chỉnh tồn của lô (cộng vào tồn hiện tại). Hao hụt: ' + vnd(loss) + '.', 'Chốt đợt')) run(() => { Stk.close(open.id, SES); V.stkTab = 'hist'; V.cnt = null; V.recSel = null; }, 'Đã chốt đợt kiểm kê'); } }, 'Chốt đợt'),
+      h('button', { class: 'btn ghost', onclick: () => { if (!sel.size) return alertBox('Chọn các dòng cần đếm lại.'); run(() => { Stk.recount(open.id, [...sel], SES); sel.clear(); }, 'Đã xóa số đếm các dòng chọn, hãy đếm lại'); } }, 'Yêu cầu đếm lại dòng chọn'),
+      h('button', { class: 'btn danger right', onclick: async () => { const r = await askReason('Hủy đợt kiểm kê', 'Lý do hủy đợt'); if (r) run(() => { Stk.cancel(open.id, r, SES); V.stkTab = 'hist'; }, 'Đã hủy đợt'); } }, 'Hủy đợt')));
+}
+function stkHist(open) {
+  const scope = h('select', null, Object.entries(SCOPE).map(([k, v]) => h('option', { value: k }, v))), note = inp('', { placeholder: 'Ghi chú (tùy chọn)' });
+  const create = MGR() && !open ? h('div', { class: 'card' }, h('h3', { style: 'margin-top:0' }, 'Tạo đợt kiểm kê'), h('div', { class: 'row' }, F('Phạm vi', scope), F('Ghi chú', note, 'grow'), h('button', { class: 'btn', onclick: () => run(() => { Stk.create(scope.value, note.value, SES); V.stkTab = 'count'; V.cnt = null; }, 'Đã tạo đợt kiểm kê') }, 'Tạo đợt')), h('p', { class: 'hint' }, 'Hàng tươi nên kiểm kê mỗi ' + S().stocktakeFreshDays + ' ngày, hàng lâu dài mỗi ' + S().stocktakeLongtermDays + ' ngày (chỉnh ở Cài đặt).')) : (!MGR() && !open ? h('p', { class: 'mut' }, 'Chưa có đợt kiểm kê nào đang mở. Quản lý tạo đợt mới khi cần.') : null);
+  const all = DB.d.stocktakes.slice().sort((a, b) => a.createdAt < b.createdAt ? 1 : -1);
+  return h('div', null, create, table(['Mã', 'Phạm vi', 'Tạo', 'Trạng thái', MGR() ? { t: 'Hao hụt', n: 1 } : '', MGR() ? { t: 'Thừa', n: 1 } : '', ''], all.map(s => { const its = DB.d.items.filter(i => i.stocktakeId === s.id && i.diffAmount != null); const loss = its.filter(i => i.diffAmount < 0).reduce((t, i) => t - i.diffAmount, 0), gain = its.filter(i => i.diffAmount > 0).reduce((t, i) => t + i.diffAmount, 0);
+    return h('tr', null, h('td', null, s.code), h('td', null, SCOPE[s.scope]), h('td', null, fmtT(s.createdAt) + ' · ' + s.createdBy), h('td', null, s.status === 'open' ? badge('b-info', 'Đang mở') : s.status === 'closed' ? badge('b-ok', 'Đã chốt ' + fmtD(dateOf(s.closedAt))) : badge('b-mut', 'Đã hủy'), s.cancelReason ? h('div', { class: 'hint' }, s.cancelReason) : null), MGR() ? h('td', { class: 'n' }, s.status === 'closed' ? vnd(loss) : '') : null, MGR() ? h('td', { class: 'n' }, s.status === 'closed' ? vnd(gain) : '') : null,
+      h('td', null, s.status === 'closed' ? h('button', { class: 'btn sm ghost', onclick: () => stkDetail(s) }, 'Chi tiết') : null)); }), { empty: 'Chưa có đợt kiểm kê.' }));
+}
+function stkDetail(s) {
+  const its = DB.d.items.filter(i => i.stocktakeId === s.id);
+  modal('Đợt ' + s.code + ' – chi tiết', table(['Sản phẩm / lô', { t: 'Đếm', n: 1 }, { t: 'Tồn máy', n: 1 }, { t: 'Chênh lệch', n: 1 }, MGR() ? { t: 'Tiền', n: 1 } : '', 'Ghi chú'], its.map(i => { const p = I().prod.get(i.productId), b = I().bat.get(i.batchId); return h('tr', null, h('td', null, p.name + ' · ' + (b ? (b.expDate ? 'HSD ' + fmtD(b.expDate) : 'không hạn') : '')), h('td', { class: 'n' }, qtyU(i.qtyCounted, p)), h('td', { class: 'n' }, qtyU(i.qtySystem, p)), h('td', { class: 'n' }, num(i.diffQty)), MGR() ? h('td', { class: 'n' }, vnd(i.diffAmount)) : null, h('td', null, i.note || '')); })), null, { wide: true });
+}
+
+/* ===== Thống kê ===== */
+function statsScreen() {
+  const T = V.st = V.st || { from: monthStart(), to: today(), mode: 'day', tab: 'sum' };
+  const ctl = h('div', { class: 'row' }, F('Từ ngày', inp(T.from, { type: 'date', onchange: e => { T.from = e.target.value; render(); } })), F('Đến ngày', inp(T.to, { type: 'date', onchange: e => { T.to = e.target.value; render(); } })),
+    T.tab === 'sum' ? F('Nhóm theo', h('select', { onchange: e => { T.mode = e.target.value; render(); } }, [['day', 'Ngày'], ['week', 'Tuần (Thứ Hai–Chủ nhật)'], ['month', 'Tháng'], ['supplier', 'Nhà cung cấp'], ['category', 'Danh mục']].map(([v, t]) => h('option', { value: v, selected: T.mode === v }, t)))) : null);
+  let body;
+  try { body = T.tab === 'sum' ? statSum(T) : statNxt(T); } catch (e) { body = h('div', { class: 'alert d' }, e.message); }
+  return h('div', null, h('h1', null, 'Thống kê và báo cáo'), h('p', { class: 'sub' }, 'Chỉ tính bản ghi chưa hoàn tác. Tiền nhập theo ngày nhập, tiền dùng theo ngày dùng, tiền hủy theo ngày ghi, hao hụt theo ngày chốt đợt.'), tabs([['sum', 'Tiền nhập – dùng – hủy'], ['nxt', 'Báo cáo Nhập – Xuất – Tồn']], T.tab, k => { T.tab = k; render(); }), ctl, body);
+}
+const labelKey = (k, mode) => mode === 'day' ? fmtD(k) : mode === 'week' ? 'Tuần ' + fmtD(k).slice(0, 5) : mode === 'month' ? k.slice(5) + '/' + k.slice(0, 4) : k;
+const pct = r => r == null ? '—' : (r * 100).toFixed(1).replace('.', ',') + '%';
+function statSum(T) {
+  const r = Stats.summary(T.from, T.to, T.mode), ch = Stats.chart(6), mx = Math.max(1, ...ch.map(c => Math.max(c.imp, c.use, c.dis)));
+  const csv = () => saveFile('thong-ke-' + T.from + '-' + T.to + '.csv', toCsv(['Nhóm', 'Tiền nhập', 'Tiền xuất dùng', 'Tiền hủy', 'Hao hụt kiểm kê', 'Thừa kiểm kê'], r.rows.map(x => [labelKey(x.key, T.mode), x.imp, x.use, x.dis, x.loss, x.gain])), 'text/csv');
+  return h('div', null, h('div', { class: 'grid' }, h('div', { class: 'stat' }, h('b', null, vnd(r.tot.imp)), h('span', null, 'Tiền nhập')), h('div', { class: 'stat' }, h('b', null, vnd(r.tot.use)), h('span', null, 'Tiền xuất dùng')), h('div', { class: 'stat' }, h('b', null, vnd(r.tot.dis)), h('span', null, 'Tiền hủy')), h('div', { class: 'stat' }, h('b', { style: 'color:var(--bad)' }, vnd(r.tot.loss)), h('span', null, 'Hao hụt kiểm kê (thừa: ' + vnd(r.tot.gain) + ')'))),
+    h('div', { class: 'card mt' }, h('b', null, 'Tỷ lệ hủy'), h('div', { class: 'row' }, h('div', null, '(a) Hủy ÷ nhập: ', h('b', null, pct(r.ratioA)), h('div', { class: 'hint' }, 'Đã bỏ đi bao nhiêu so với tiền mua vào')), h('div', null, '(b) Hủy ÷ (dùng + hủy + hao hụt): ', h('b', null, pct(r.ratioB)), h('div', { class: 'hint' }, 'Trong hàng rời kho, bao nhiêu phần bị lãng phí'))), r.ratioA == null || r.ratioB == null ? h('p', { class: 'hint' }, 'Mẫu số bằng 0 thì hiển thị "—".') : null),
+    h('div', { class: 'row' }, h('h2', { style: 'margin:0' }, 'Chi tiết'), h('button', { class: 'btn sm ghost right', onclick: csv }, 'Xuất CSV')),
+    table([{ t: 'Nhóm' }, { t: 'Tiền nhập', n: 1 }, { t: 'Xuất dùng', n: 1 }, { t: 'Hủy', n: 1 }, { t: 'Hao hụt', n: 1 }, { t: 'Thừa', n: 1 }], r.rows.map(x => h('tr', null, h('td', null, labelKey(x.key, T.mode)), h('td', { class: 'n' }, vnd(x.imp)), h('td', { class: 'n' }, vnd(x.use)), h('td', { class: 'n' }, vnd(x.dis)), h('td', { class: 'n' }, vnd(x.loss)), h('td', { class: 'n' }, vnd(x.gain)))), { empty: 'Không có dữ liệu trong khoảng này.' }),
+    h('h2', null, 'Biểu đồ 6 tháng gần nhất'), h('div', { class: 'legend' }, [['Nhập', '#3f7d5a'], ['Xuất dùng', '#c08a2b'], ['Hủy', '#b3261e']].map(([t, c]) => h('span', null, h('i', { style: 'background:' + c }), t))),
+    h('div', { class: 'card' }, h('div', { class: 'chart' }, ch.map(c => h('div', { class: 'g' }, h('div', { class: 'bars' }, [[c.imp, '#3f7d5a'], [c.use, '#c08a2b'], [c.dis, '#b3261e']].map(([v, col]) => h('div', { class: 'bar', title: vnd(v), style: 'height:' + Math.max(2, v / mx * 150) + 'px;background:' + col }))), h('div', { class: 'l' }, c.key.slice(5) + '/' + c.key.slice(2, 4)))))));
+}
+function statNxt(T) {
+  const r = Stats.nxt(T.from, T.to), fq = (q, p) => num(q) + ' ' + p.unit;
+  const csv = () => saveFile('nhap-xuat-ton-' + T.from + '-' + T.to + '.csv', toCsv(['Mã', 'Sản phẩm', 'Đơn vị', 'Tồn đầu', 'Nhập', 'Dùng', 'Hủy', 'Điều chỉnh', 'Tồn cuối', 'Tiền tồn đầu', 'Tiền nhập', 'Tiền dùng', 'Tiền hủy', 'Tiền điều chỉnh', 'Tiền tồn cuối', 'Chênh lệch làm tròn'], r.rows.map(x => [x.p.code, x.p.name, x.p.unit, x.openQ, x.impQ, x.useQ, x.disQ, x.adjQ, x.closeQ, x.openA, x.impA, x.useA, x.disA, x.adjA, x.closeA, x.roundA])), 'text/csv');
+  const roundTot = r.rows.reduce((s, x) => s + x.roundA, 0);
+  return h('div', null, h('div', { class: 'alert ' + (r.balanced ? 'o' : 'd') }, r.balanced ? '✓ Số liệu cân đối: tồn đầu + nhập − dùng − hủy ± điều chỉnh = tồn cuối cho mọi sản phẩm.' : '⚠ Có sản phẩm không cân đối (xem cột Lệch).'),
+    h('div', { class: 'row' }, h('span', { class: 'hint' }, 'Số lượng theo đơn vị tồn; dòng tiền cuối bảng là chênh lệch làm tròn.'), h('button', { class: 'btn sm ghost right', onclick: csv }, 'Xuất CSV')),
+    table(['Sản phẩm', { t: 'Tồn đầu', n: 1 }, { t: 'Nhập', n: 1 }, { t: 'Dùng', n: 1 }, { t: 'Hủy', n: 1 }, { t: 'Điều chỉnh', n: 1 }, { t: 'Tồn cuối', n: 1 }, { t: 'Lệch', n: 1 }, { t: 'Tiền tồn cuối', n: 1 }], r.rows.map(x => h('tr', null, h('td', null, h('b', null, x.p.name), h('div', { class: 'hint' }, x.p.code)), h('td', { class: 'n' }, fq(x.openQ, x.p)), h('td', { class: 'n' }, fq(x.impQ, x.p)), h('td', { class: 'n' }, fq(x.useQ, x.p)), h('td', { class: 'n' }, fq(x.disQ, x.p)), h('td', { class: 'n' }, (x.adjQ > 0 ? '+' : '') + fq(x.adjQ, x.p)), h('td', { class: 'n' }, fq(x.closeQ, x.p)), h('td', { class: 'n', style: x.diffQ ? 'color:var(--bad)' : null }, x.diffQ ? num(x.diffQ) : '0'), h('td', { class: 'n' }, vnd(x.closeA)))), { empty: 'Không có sản phẩm phát sinh trong kỳ.' }),
+    r.rows.length ? h('p', { class: 'hint' }, 'Chênh lệch làm tròn tiền (tồn cuối tính theo lô so với cộng trừ các dòng): ' + vnd(roundTot)) : null);
+}
+
+/* ===== Cài đặt ===== */
+async function loadDemo() {
+  const cat = n => DB.d.categories.find(c => c.name === n).id, P = c => DB.d.products.find(p => p.code === c).id, tdy = today();
+  const mk = (code, name, c, unit, shelf, ref, extra) => Prod.save(Object.assign({ code, name, categoryId: cat(c), unit, hasExpiry: shelf != null, shelfLifeDays: shelf, refPrice: ref, minStock: 0 }, extra || {}), SES);
+  mk('CAM', 'Cam sành', 'Trái cây', 'kg', 5, 32000, { minStock: 10 }); mk('CHANH', 'Chanh', 'Trái cây', 'kg', 7, 28000, { minStock: 5 }); mk('DUAHAU', 'Dưa hấu', 'Trái cây', 'kg', 4, 15000);
+  mk('CFBOT', 'Cà phê bột', 'Cà phê', 'kg', 180, 190000, { minStock: 3, subUnit: 'g', subPerUnit: 1000 }); mk('TRAOLONG', 'Trà ô long', 'Trà', 'kg', 365, 240000); mk('DUONG', 'Đường cát', 'Đường', 'kg', 540, 22000, { minStock: 10 }); mk('SUADAC', 'Sữa đặc', 'Sữa đặc', 'hộp', 365, 24000, { minStock: 24 }); mk('LY', 'Ly nhựa 500ml', 'Vật tư ly – ống hút', 'cái', null, 900, { minStock: 500 });
+  DB.load(); const sf = DB.d.suppliers.find(s => s.type === 'fresh' && s.status === 'active').id, sl = DB.d.suppliers.find(s => s.type === 'longterm' && s.status === 'active').id, d = n => addDays(tdy, n);
+  Receive.create({ source: 'supplier', supplierId: sf, receivedAt: d(-4), invoiceNo: 'TC-0112', lines: [{ productId: P('CAM'), qty: 20, unitPrice: 31000, expDate: d(1) }, { productId: P('CHANH'), qty: 8, unitPrice: 27000, expDate: d(3) }] }, SES); DB.load();
+  Receive.create({ source: 'supplier', supplierId: sf, receivedAt: d(-1), invoiceNo: 'TC-0115', lines: [{ productId: P('CAM'), qty: 15, unitPrice: 33000, expDate: d(4) }, { productId: P('DUAHAU'), qty: 12, unitPrice: 15000, expDate: d(3) }] }, SES); DB.load();
+  Receive.create({ source: 'supplier', supplierId: sl, receivedAt: d(-6), invoiceNo: 'HC-2201', lines: [{ productId: P('CFBOT'), qty: 5, unitPrice: 188000, expDate: d(170) }, { productId: P('TRAOLONG'), qty: 2, unitPrice: 240000, expDate: d(300) }, { productId: P('DUONG'), qty: 30, unitPrice: 22000, expDate: d(400) }, { productId: P('SUADAC'), qty: 48, unitPrice: 24000, expDate: d(20) }, { productId: P('LY'), qty: 2000, unitPrice: 850 }] }, SES); DB.load();
+  Receive.create({ source: 'external', externalName: 'Siêu thị gần cửa hàng', externalReason: 'NCC trái cây giao thiếu chanh', receivedAt: d(-1), lines: [{ productId: P('CHANH'), qty: 3, unitPrice: 35000, expDate: d(5) }] }, { name: SES.name, role: 'staff' }); DB.load();
+  Usage.save({ productId: P('CAM'), qty: 9, usedDate: d(-2) }, SES); DB.load(); Usage.save({ productId: P('CAM'), qty: 6, usedDate: d(-1) }, SES); DB.load(); Usage.save({ productId: P('CFBOT'), qty: Usage.toStockQty(I().prod.get(P('CFBOT')), 800, 'g'), inputQty: 800, inputUnit: 'g', usedDate: d(-1) }, SES); DB.load();
+  Usage.save({ productId: P('CHANH'), qty: 2.5, usedDate: tdy }, SES); DB.load(); Usage.save({ productId: P('SUADAC'), qty: 20, usedDate: tdy }, SES); DB.load();
+  const cam = DB.d.batches.find(b => b.productId === P('CAM') && b.expDate === d(1)); Disp.save({ batchId: cam.id, qty: 1.5, reason: 'damaged', note: 'Dập, úng vỏ' }, { name: SES.name, role: 'staff' });
+}
+function settingsScreen() {
+  const s = S(), sw = storageWarning(), T = V.set = V.set || { tab: 'gen' };
+  const tabsEl = tabs([['gen', 'Chung'], ['staff', 'Nhân viên & PIN'], ['data', 'Sao lưu & lưu trữ']], T.tab, k => { T.tab = k; render(); });
+  let body;
+  if (T.tab === 'gen') {
+    const e = { wf: inp(s.warnDaysFresh, { type: 'number', min: 0 }), wl: inp(s.warnDaysLongterm, { type: 'number', min: 0 }), sf: inp(s.stocktakeFreshDays, { type: 'number', min: 1 }), sl: inp(s.stocktakeLongtermDays, { type: 'number', min: 1 }), bd: inp(s.backdateMaxDays, { type: 'number', min: 0 }) };
+    body = h('div', { class: 'card' }, h('h3', { style: 'margin-top:0' }, 'Ngưỡng cảnh báo hạn mặc định (ngày)'), h('div', { class: 'row' }, F('Hàng tươi', e.wf), F('Hàng lâu dài', e.wl)), h('p', { class: 'hint' }, 'Ngưỡng tra theo thứ tự: sản phẩm → danh mục → cài đặt chung.'),
+      h('h3', null, 'Chu kỳ kiểm kê (ngày)'), h('div', { class: 'row' }, F('Hàng tươi', e.sf), F('Hàng lâu dài', e.sl)), h('h3', null, 'Ghi bù xuất dùng'), h('div', { class: 'row' }, F('Nhân viên được lùi tối đa (ngày)', e.bd)),
+      h('button', { class: 'btn mt', onclick: () => run(() => Backup.updateSettings({ warnDaysFresh: e.wf.value, warnDaysLongterm: e.wl.value, stocktakeFreshDays: e.sf.value, stocktakeLongtermDays: e.sl.value, backdateMaxDays: e.bd.value }, SES), 'Đã lưu cài đặt') }, 'Lưu cài đặt'));
+  } else if (T.tab === 'staff') {
+    const nm = inp('', { placeholder: 'Tên nhân viên mới', maxlength: 40 }), o = inp('', { type: 'password', inputmode: 'numeric', maxlength: 8 }), n1 = inp('', { type: 'password', inputmode: 'numeric', maxlength: 8 }), n2 = inp('', { type: 'password', inputmode: 'numeric', maxlength: 8 });
+    body = h('div', null, h('div', { class: 'card' }, h('h3', { style: 'margin-top:0' }, 'Danh sách nhân viên'), h('p', { class: 'hint' }, 'Tên chọn từ danh sách khi đăng nhập và ghi vào mọi bản ghi. Ngừng một tên không xóa các bản ghi cũ.'),
+      table(['Tên', ''], s.staff.map(n => h('tr', null, h('td', null, n), h('td', null, h('button', { class: 'btn sm ghost', onclick: async () => { if (await confirmBox('Ngừng tên "' + n + '"?', 'Ngừng', true)) run(() => Auth.removeStaff(n, SES), 'Đã ngừng'); } }, 'Ngừng'))))),
+      h('div', { class: 'row' }, F('Thêm nhân viên', nm, 'grow'), h('button', { class: 'btn', onclick: () => run(() => Auth.addStaff(nm.value, SES), 'Đã thêm') }, 'Thêm'))),
+      h('div', { class: 'card' }, h('h3', { style: 'margin-top:0' }, 'Đổi mã PIN Quản lý'), h('div', { class: 'row' }, F('PIN cũ', o), F('PIN mới (4–8 số)', n1), F('Nhập lại PIN mới', n2), h('button', { class: 'btn', onclick: () => run(() => { if (n1.value !== n2.value) fail('Hai lần nhập PIN mới không khớp.'); Auth.setPin(n1.value, o.value); }, 'Đã đổi PIN') }, 'Đổi PIN'))));
+  } else {
+    const file = h('input', { type: 'file', accept: '.json,application/json' }), paste = h('textarea', { placeholder: 'Hoặc dán nội dung JSON vào đây', style: 'min-height:80px' });
+    const cut = inp(addMonths(today(), -3), { type: 'date', max: addMonths(today(), -3) });
+    const doRestore = async txt => {
+      let obj; try { obj = JSON.parse(txt); } catch (e) { return alertBox('Không đọc được file JSON.', 'File sai'); }
+      const err = Backup.validate(obj); if (err.length) return alertBox(err.join('\n'), 'File sai');
+      const sm = Backup.summary(obj);
+      if (!(await confirmBox('Khôi phục sẽ GHI ĐÈ toàn bộ dữ liệu hiện tại.\nTrong file: ' + Object.entries(sm).map(([k, v]) => k + ' ' + v).join(', ') + '.\nHệ thống sẽ đưa bản sao lưu dữ liệu hiện tại để bạn lưu trước khi ghi đè.', 'Ghi đè', true))) return;
+      saveFile('cong-kho-truoc-khi-khoi-phuc-' + today() + '.json', JSON.stringify(Backup.exportAll()), 'application/json');
+      run(() => Backup.restore(obj, SES), 'Đã khôi phục');
+    };
+    body = h('div', null,
+      h('div', { class: 'card' }, h('h3', { style: 'margin-top:0' }, 'Dung lượng'), h('div', { style: 'height:12px;border-radius:99px;background:var(--acc2);overflow:hidden' }, h('div', { style: 'height:100%;width:' + Math.min(100, sw.pct * 100) + '%;background:' + (sw.warn ? 'var(--bad)' : 'var(--acc)') })), h('p', { class: sw.warn ? 'err' : 'hint' }, sw.used.toLocaleString('vi-VN') + ' / ' + Store.QUOTA.toLocaleString('vi-VN') + ' ký tự (' + (sw.pct * 100).toFixed(1) + '%)' + (sw.warn ? ' – từ 80% hãy lưu trữ dữ liệu cũ.' : '')),
+        h('p', { class: 'hint' }, 'Sao lưu gần nhất: ' + (s.lastBackupAt ? fmtT(s.lastBackupAt) : 'chưa lần nào') + ' · Lưu trữ gần nhất: ' + (s.lastArchiveAt ? fmtT(s.lastArchiveAt) : 'chưa lần nào'))),
+      h('div', { class: 'card' }, h('h3', { style: 'margin-top:0' }, 'Sao lưu (xuất JSON)'), h('p', { class: 'hint' }, 'Dữ liệu chỉ nằm trong trình duyệt này; xóa dữ liệu trình duyệt là mất. Hãy sao lưu thường xuyên.'), h('button', { class: 'btn', onclick: () => run(() => { saveFile('cong-kho-' + today() + '.json', JSON.stringify(Backup.exportAll(), null, 1), 'application/json'); Backup.markBackup(SES); }) }, 'Tải bản sao lưu')),
+      h('div', { class: 'card' }, h('h3', { style: 'margin-top:0' }, 'Khôi phục (nhập JSON)'), h('div', { class: 'row' }, F('Chọn file', file, 'grow'), h('button', { class: 'btn', onclick: () => { const f = file.files[0]; if (!f) return alertBox('Chưa chọn file.'); const rd = new FileReader(); rd.onload = () => doRestore(String(rd.result)); rd.readAsText(f); } }, 'Khôi phục từ file')),
+        F('', paste), h('button', { class: 'btn ghost mt', onclick: () => doRestore(paste.value) }, 'Khôi phục từ nội dung dán')),
+      h('div', { class: 'card' }, h('h3', { style: 'margin-top:0' }, 'Lưu trữ dữ liệu cũ'), h('p', { class: 'hint' }, 'Tải file lưu trữ rồi xóa các lô đã hết tồn (hoặc đã hủy nhập), nhập trước mốc ngày, cùng bản ghi liên quan. Mốc phải cách hôm nay ít nhất 3 tháng. Thống kê sau đó chỉ gồm dữ liệu còn lại.'),
+        h('div', { class: 'row' }, F('Lưu trữ dữ liệu trước ngày', cut), h('button', { class: 'btn', onclick: async () => {
+          let plan; try { plan = Backup.archivePlan(cut.value, SES); } catch (e) { return alertBox(e.message); }
+          if (!plan.batches.length) return alertBox('Không có lô nào đủ điều kiện lưu trữ trước ngày ' + fmtD(cut.value) + '.');
+          if (!(await confirmBox('Sẽ lưu trữ và xóa khỏi máy: ' + plan.batches.length + ' lô, ' + plan.usages.length + ' xuất dùng, ' + plan.disposals.length + ' hủy, ' + plan.items.length + ' dòng kiểm kê.\nGiải phóng khoảng ' + plan.size.toLocaleString('vi-VN') + ' ký tự.\nBước 1: tải file lưu trữ. Bước 2: xóa sau khi bạn xác nhận đã tải.', 'Tải file lưu trữ'))) return;
+          saveFile('cong-kho-luu-tru-' + cut.value + '.json', JSON.stringify(Backup.archiveFile(plan)), 'application/json');
+          if (await confirmBox('Bạn đã tải (hoặc sao chép) file lưu trữ chưa? Chỉ bấm Xóa khi đã giữ file an toàn.', 'Xóa dữ liệu đã lưu trữ', true)) run(() => Backup.archiveApply(plan, SES), 'Đã lưu trữ');
+        } }, 'Xem trước & lưu trữ'))),
+      h('div', { class: 'card' }, h('h3', { style: 'margin-top:0' }, 'Xóa dữ liệu, làm lại từ đầu'), h('p', { class: 'hint' }, 'Xóa toàn bộ dữ liệu của ứng dụng trên trình duyệt này (danh mục, sản phẩm, nhập/xuất, mã PIN). Không hoàn tác được.'), h('button', { class: 'btn ghost', onclick: async () => { if (await confirmBox('Xóa TOÀN BỘ dữ liệu và làm lại từ đầu?', 'Xóa hết', true)) { Object.keys(localStorage).filter(k => k.startsWith('cong_')).forEach(k => localStorage.removeItem(k)); try { sessionStorage.clear(); } catch (e) {} location.reload(); } } }, 'Xóa hết dữ liệu')));
+  }
+  return h('div', null, h('h1', null, 'Cài đặt'), tabsEl, body);
+}
+
+const SCREENS = { home: homeScreen, suppliers: suppliersScreen, catalog: catalogScreen, receive: receiveScreen, stock: stockScreen, usage: usageScreen, disposal: disposalScreen, stocktake: stocktakeScreen, stats: statsScreen, settings: settingsScreen };
+
+/* ===== Khởi động ===== */
+function lsBackend() {
+  try { const k = '__cong_test'; localStorage.setItem(k, '1'); localStorage.removeItem(k); return { getItem: k => localStorage.getItem(k), setItem: (k, v) => localStorage.setItem(k, v), removeItem: k => localStorage.removeItem(k), keys: () => Object.keys(localStorage) }; }
+  catch (e) { return memBackend(); }
+}
+function fatalScreen(e) {
+  const root = $('#app'); root.textContent = '';
+  const ta = h('textarea', { placeholder: 'Dán nội dung file sao lưu JSON vào đây', style: 'min-height:120px' });
+  root.append(h('div', { class: 'login' }, h('div', { class: 'card' }, h('h2', { style: 'margin-top:0;color:var(--bad)' }, 'Dữ liệu bị hỏng'), h('p', null, e.message), h('p', { class: 'hint' }, 'Ứng dụng chặn ghi để không làm mất thêm dữ liệu. Hãy khôi phục từ file sao lưu JSON gần nhất.'), ta,
+    h('button', { class: 'btn mt', onclick: async () => { try { const obj = JSON.parse(ta.value), er = Backup.validate(obj); if (er.length) throw new Error(er.join('\n')); const d = obj.schemaVersion < 2 ? Backup.migrate(obj) : obj.data, en = {}; for (const s in KEYMAP) en[KEYMAP[s]] = d[KEYMAP[s]]; Store.corrupt = {}; if (!Store.setMany(en, Store.rev())) throw new Error('Không ghi được'); location.reload(); } catch (x) { alertBox(x.message, 'Không khôi phục được'); } } }, 'Khôi phục'))));
+}
+function boot() {
+  Store.backend = lsBackend();
+  try { DB.load(); ensureSeed(); } catch (e) { fatalScreen(e); return; }
+  SES = sesGet(); if (SES && !DB.d.settings[0].staff.includes(SES.name)) SES = null;
+  SCREEN = (location.hash || '#home').slice(1); if (!SCREENS[SCREEN]) SCREEN = 'home';
+  let lastDay = today(); setInterval(() => { if (today() !== lastDay) { lastDay = today(); DB.I = null; render(); } }, 60000);
+  window.addEventListener('focus', () => { if (SES && !document.querySelector('.ov') && Store.rev() === DB.rev) { DB.I = null; } });
+  render();
+}
+boot();
+
+</script></body></html>

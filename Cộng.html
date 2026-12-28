@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title> Kho hàng của Cộng</title>
+<link rel="stylesheet" href="style.css">
+</head>
+  <header><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4ZoZ41v6WpYdBSK5vNaJzGiqGBaZOCAXikHnnzcl2Vg&s=10" alt="Logo Cộng">
+    <h1>Quản lý kho Cộng Cà Phê</h1>
+  </header>
+    <h2>Danh sách sản phẩm</h2>
+    <form id ="form-sp">
+        <input id="ten" placeholder="Tên sản phẩm" required>
+<select id="don-vi">
+      <option>Kg</option>
+      <option>Gram</option>
+      <option>Lít</option>
+      <option>Gói</option>
+      <option>Hộp</option>
+      <option>Chai</option>
+      <option>Cây, Túi (50 cái)</option>
+</select>
+        <button>Thêm</button>
+    </form>
+
+    <table id="productTable">
+        <thead>
+            <tr>
+                <th>Tên sản phẩm</th>
+                <th>Đơn vị</th>
+            </tr>
+        </thead>
+        <tbody
+            id="ds"></tbody>
+    </table>
+    <h2>Nhập hàng</h2>
+  <form id="form-nhap">
+    <select id="n-sp" required></select>
+    <input id="n-sl" type="number" min="0" step="any" placeholder="Số lượng" required>
+    <input id="n-gia" type="number" min="1" placeholder="Đơn giá (đ)" required>
+    <label>HSD <input id="n-hsd" type="date" required></label>
+    <button>Nhập</button>
+  </form>
+  <div id="khung-ngay">
+  <h2>Hàng nhập theo ngày</h2>
+  <input type="date" id="xem-ngay">
+  <table>
+    <thead>
+      <tr>
+        <th>Sản phẩm</th>
+        <th>Nguồn</th>
+        <th>Số lượng</th>
+        <th>Đơn giá</th>
+        <th>Thành tiền</th>
+      </tr>
+    </thead>
+  </table>
+</div>
+<h2>Tồn kho theo lô</h2>
+  <table>
+    <thead>
+        <tr>
+            <th>Sản phẩm</th>
+            <th>HSD</th>
+            <th>Tồn</th>
+            <th>Trạng thái</th>
+        </tr>
+    </thead>
+    <tbody id="ds-ton"></tbody>
+  </table>
+<h2>Xuất dùng</h2>
+  <form id="form-xuat">
+    <select id="x-sp" required></select>
+    <input id="x-sl" type="number" min="0" step="any" placeholder="Số lượng" required>
+    <button>Xuất</button>
+  </form>
+<h2>Tiêu hủy và kiểm kê</h2>
+  <form id="form-dc">
+    <select id="d-lo" required></select>
+    <select id="d-loai">
+    <option value="huy">Tiêu hủy (nhập số lượng hủy)</option>
+    <option value="kiemke">Kiểm kê (nhập số đếm thực tế)</option>
+    </select>
+    <input id="d-sl" type="number" min="0" step="any" placeholder="Số" required>
+    <button>Ghi</button>
+  </form>
+<h2>Thống kê tiền</h2>
+  <p id="tk"></p>
+  <div id="khung-ls">
+  <h2>Lịch sử</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Ngày</th>
+        <th>Việc</th>
+        <th>Sản phẩm</th>
+        <th>Số lượng</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody id="ds-ls"></tbody>
+  </table>
+</div>
+      <script src="kho.js"></script>
+        <script src="app.js"></script>
+</body>
+</html>

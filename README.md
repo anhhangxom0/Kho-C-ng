@@ -9,4 +9,3 @@
 ## Lưu ý về dữ liệu
 - Dữ liệu lưu trong `localStorage` của trình duyệt, chỉ nằm trên máy đang dùng.
 - Luôn mở đúng một địa chỉ trên một trình duyệt cố định, và sao lưu JSON định kỳ ở Cài đặt.
-- Phân quyền chỉ ở mức giao diện, không thay cho bảo mật tài khoản thật.
